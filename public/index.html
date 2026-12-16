@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SN - notes | Raporty budowy</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar no-print">
+    <div class="brand">
+      <span class="brand-badge">SN</span>
+      <div>
+        <h1>SN - notes</h1>
+        <small>Bautagesbericht • Neon PostgreSQL</small>
+      </div>
+    </div>
+
+    <nav class="tabs">
+      <button class="tab active" data-tab="dashboard">Dashboard</button>
+      <button class="tab" data-tab="reports">Raporty (PDF)</button>
+      <button class="tab" data-tab="sites">Budowy</button>
+      <button class="tab" data-tab="employees">Pracownicy</button>
+    </nav>
+
+    <div class="header-right">
+      <button id="theme-toggle" class="theme-toggle" title="Zmień motyw (jasny/ciemny)">🌙</button>
+      <div class="header-clock">
+        <div id="clock-time" class="t">--:--:--</div>
+        <div id="clock-date" class="d">--.--.----</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- TAB 0: DASHBOARD -->
+    <section id="tab-dashboard" class="tab-panel active">
+      <div id="kpi-grid" class="kpi-grid"></div>
+
+      <div class="card">
+        <div class="card-head">
+          <h2>Opóźnienia raportów wg budów</h2>
+          <span class="muted-note">Dni robocze bez raportu od ostatniego wpisu do dziś (z pominięciem niedziel i świąt w landzie)</span>
+        </div>
+        <div id="delay-chart" class="delay-chart"></div>
+      </div>
+    </section>
+
+    <!-- TAB 1: RAPORTY -->
+    <section id="tab-reports" class="tab-panel">
+      <div class="reports-layout">
+        <aside class="sidebar no-print">
+          <div class="sidebar-controls">
+            <select id="filter-site">
+              <option value="">Wszystkie budowy</option>
+            </select>
+            
+          </div>
+
+          <div id="calendar-widget" class="calendar-widget"></div>
+
+          <div id="reports-list" class="reports-list"></div>
+        </aside>
+
+        <section class="report-stage">
+          <div id="report-toolbar" class="report-toolbar no-print hidden">
+            <div class="toolbar-left">
+              <button id="btn-edit-report" class="btn">Edytuj raport</button>
+              <button id="btn-save-report" class="btn btn-primary hidden">Zapisz w bazie</button>
+              <button id="btn-cancel-edit" class="btn hidden">Anuluj</button>
+            </div>
+            <div class="toolbar-right">
+              <button id="btn-print-report" class="btn">Drukuj / PDF</button>
+              <button id="btn-delete-report" class="btn btn-danger">Usuń</button>
+            </div>
+          </div>
+
+          <div id="report-sheet" class="pdf-sheet">
+            <div class="empty-state">Wybierz raport z kalendarza lub listy po lewej, albo kliknij „+ Nowy raport”.</div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- TAB 2: BUDOWY -->
+    <section id="tab-sites" class="tab-panel">
+      <div class="panel-header">
+        <h2>Budowy (<code>sites</code>)</h2>
+        <button id="btn-new-site" class="btn btn-primary">+ Dodaj budowę</button>
+      </div>
+      <div id="sites-table-wrap" class="table-wrap"></div>
+    </section>
+
+    <!-- TAB 3: PRACOWNICY -->
+    <section id="tab-employees" class="tab-panel">
+      <div class="panel-header">
+        <h2>Pracownicy (<code>employees</code>)</h2>
+        <div class="header-actions">
+          <input id="emp-search" type="search" placeholder="Szukaj po nazwisku, ID, firmie, telefonie..." />
+          <button id="btn-new-employee" class="btn btn-primary">+ Dodaj pracownika</button>
+        </div>
+      </div>
+      <div id="employees-table-wrap" class="table-wrap"></div>
+    </section>
+  </main>
+
+  <!-- MODAL -->
+  <div id="modal-backdrop" class="modal-backdrop hidden no-print">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="modal-title">Szczegóły</h3>
+        <button id="modal-close" class="btn-icon">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden no-print"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

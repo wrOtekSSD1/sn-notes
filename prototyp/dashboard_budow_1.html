@@ -1,0 +1,2132 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard Budów</title>
+<style>
+/* =========================================================
+   SYSTEM WYGLĄDU – nowoczesny, dwumotywowy, kolory wg logo
+   ========================================================= */
+:root{
+  /* marka (logo: czerwień #FF0000, żółć #FFE700) */
+  --brand:#ff2f2f;
+  --brand-d:#d41c1c;
+  --brand-soft:rgba(255,47,47,.11);
+  --gold:#ffd400;
+  --gold-d:#e6a800;
+  --gold-ink:#8a6400;
+
+  /* powierzchnie */
+  --bg:#f4f6fb;
+  --bg-grad:
+    radial-gradient(1100px 520px at 8% -12%, rgba(255,47,47,.075), transparent 62%),
+    radial-gradient(900px 460px at 100% -8%, rgba(255,212,0,.11), transparent 58%);
+  --card:#ffffff;
+  --surface:#f7f9fd;
+  --surface-2:#eef2f8;
+  --input:#ffffff;
+
+  /* tekst */
+  --ink:#111827;
+  --ink-2:#334155;
+  --muted:#64748b;
+  --faint:#94a3b8;
+
+  /* linie */
+  --line:#e6ebf3;
+  --line-2:#d5deeb;
+
+  /* akcenty */
+  --accent:#e52323;
+  --accent-d:#bf1b1b;
+  --ok:#16a34a; --ok-bg:#dcfce7; --ok-ink:#166534;
+  --warn:#d97706; --warn-bg:#fef3c7; --warn-ink:#92400e;
+  --bad:#dc2626; --bad-bg:#fee2e2; --bad-ink:#991b1b;
+
+  --shadow:0 1px 2px rgba(16,24,40,.04), 0 8px 24px rgba(16,24,40,.055);
+  --shadow-hover:0 14px 34px rgba(16,24,40,.10);
+  --radius:14px;
+}
+
+:root[data-theme="dark"]{
+  --brand:#ff5353;
+  --brand-d:#ff7474;
+  --brand-soft:rgba(255,83,83,.15);
+  --gold:#ffe700;
+  --gold-d:#ffcf00;
+  --gold-ink:#ffe700;
+
+  --bg:#0a0f1c;
+  --bg-grad:
+    radial-gradient(1000px 500px at 6% -14%, rgba(255,83,83,.12), transparent 60%),
+    radial-gradient(850px 440px at 100% -10%, rgba(255,231,0,.07), transparent 55%);
+  --card:#111a2d;
+  --surface:#0e1729;
+  --surface-2:#18243d;
+  --input:#0c1526;
+
+  --ink:#eef3ff;
+  --ink-2:#c3d0e9;
+  --muted:#8ea2c5;
+  --faint:#5f7294;
+
+  --line:#223150;
+  --line-2:#2e4064;
+
+  --accent:#ff5555;
+  --accent-d:#ff7878;
+  --ok:#34d399; --ok-bg:rgba(52,211,153,.14); --ok-ink:#6ee7b7;
+  --warn:#fbbf24; --warn-bg:rgba(251,191,36,.14); --warn-ink:#fcd34d;
+  --bad:#fb7185; --bad-bg:rgba(251,113,133,.14); --bad-ink:#fda4af;
+
+  --shadow:0 2px 4px rgba(0,0,0,.28), 0 10px 28px rgba(0,0,0,.28);
+  --shadow-hover:0 18px 40px rgba(0,0,0,.42);
+}
+
+*{box-sizing:border-box;}
+html,body{height:100%;margin:0;}
+body{
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-feature-settings:"tnum" 1,"cv11" 1;
+  background-color:var(--bg);
+  background-image:var(--bg-grad);
+  background-attachment:fixed;
+  color:var(--ink);
+  display:flex; flex-direction:column; height:100vh; overflow:hidden;
+  transition:background-color .25s,color .25s;
+}
+::selection{background:var(--brand-soft);color:var(--ink);}
+
+/* ---------- nagłówek ---------- */
+header.top{
+  position:relative;
+  background:linear-gradient(115deg,#0d1424 0%,#162034 52%,#321217 100%);
+  color:#fff;
+  padding:13px 24px;
+  flex-shrink:0;
+  display:flex; align-items:center; gap:16px;
+  box-shadow:0 6px 22px rgba(8,13,26,.28);
+  z-index:20;
+}
+header.top::after{
+  content:'';position:absolute;left:0;right:0;bottom:0;height:3px;
+  background:linear-gradient(90deg,var(--brand) 0%,var(--brand) 46%,var(--gold) 46%,var(--gold) 100%);
+  opacity:.95;
+}
+.brand{display:flex;align-items:center;gap:14px;min-width:0;}
+.brand-logo{
+  width:48px;height:48px;flex-shrink:0;
+  object-fit:contain;
+  border-radius:13px;
+  background:#fff;
+  padding:4px;
+  border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 4px 16px rgba(0,0,0,.28),0 0 0 3px rgba(255,255,255,.05);
+}
+.brand h1{
+  font-size:19px;margin:0;font-weight:750;letter-spacing:.2px;
+  line-height:1.2;
+}
+.brand .sub{font-size:12px;color:#aebbd4;margin-top:4px;letter-spacing:.1px;}
+.header-right{
+  margin-left:auto;display:flex;align-items:center;gap:14px;flex-shrink:0;
+}
+.theme-toggle{
+  width:40px;height:40px;border-radius:12px;
+  border:1px solid rgba(255,255,255,.16);
+  background:rgba(255,255,255,.07);
+  color:#fff;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  transition:background .16s,transform .16s,border-color .16s;
+}
+.theme-toggle:hover{background:rgba(255,255,255,.16);transform:translateY(-1px);border-color:var(--gold);}
+.theme-toggle svg{display:block;}
+.header-clock{
+  border-left:1px solid rgba(255,255,255,.16);
+  padding-left:16px;
+  display:flex;flex-direction:column;align-items:flex-end;
+  font-variant-numeric:tabular-nums;
+}
+.header-clock .t{font-size:20px;font-weight:750;letter-spacing:.6px;line-height:1.1;}
+.header-clock .d{font-size:11px;color:#aebbd4;margin-top:4px;text-transform:uppercase;letter-spacing:.7px;}
+
+/* ---------- główny obszar ---------- */
+main{flex:1;overflow:auto;padding:24px;scrollbar-color:var(--line-2) transparent;}
+main::-webkit-scrollbar{width:9px;}
+main::-webkit-scrollbar-thumb{background:var(--line-2);border-radius:5px;}
+.wrap{max-width:1240px;margin:0 auto;}
+
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  margin-bottom:20px;
+  overflow:hidden;
+  transition:box-shadow .2s,border-color .2s,background-color .25s;
+}
+.card:hover{box-shadow:var(--shadow-hover);}
+.card h2{
+  margin:0;
+  padding:15px 18px;
+  font-size:13px;font-weight:750;
+  letter-spacing:.35px;
+  text-transform:uppercase;
+  color:var(--ink);
+  background:var(--surface);
+  border-bottom:1px solid var(--line);
+  display:flex;align-items:center;gap:8px;
+}
+.card h2::before{
+  content:'';width:4px;height:15px;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand),var(--gold));
+  flex-shrink:0;
+}
+.card h2 .cnt{color:var(--muted);font-weight:600;text-transform:none;letter-spacing:0;font-size:12px;}
+
+/* ---------- tabele ---------- */
+table.tbl{width:100%;border-collapse:collapse;font-size:14px;}
+.tbl th{
+  text-align:left;padding:12px 16px;font-size:10.5px;text-transform:uppercase;
+  letter-spacing:.7px;color:var(--muted);background:var(--surface-2);
+  border-bottom:1px solid var(--line);font-weight:750;
+  position:sticky;top:0;z-index:2;
+}
+.tbl th.sortable{cursor:pointer;user-select:none;transition:background .12s,color .12s;}
+.tbl th.sortable:hover{background:var(--brand-soft);color:var(--accent);}
+.tbl th.active-sort{color:var(--accent);}
+.sort-ind{display:inline-block;margin-left:6px;opacity:.5;font-size:10px;}
+.tbl th.active-sort .sort-ind{opacity:1;}
+.tbl td{
+  padding:12px 16px;border-bottom:1px solid var(--line);
+  vertical-align:middle;white-space:pre-line;word-break:break-word;
+  color:var(--ink-2);
+}
+.tbl tbody tr:last-child td{border-bottom:none;}
+.tbl tbody tr.clickable{cursor:pointer;transition:background .12s;}
+.tbl tbody tr.clickable:hover{background:var(--brand-soft);}
+.tbl tbody tr.clickable:hover .nr{color:var(--accent);}
+.tbl .empty{padding:30px 16px;text-align:center;color:var(--muted);font-style:italic;}
+.tbl .empty a{color:var(--accent);font-weight:700;text-decoration:none;}
+.tbl .empty a:hover{text-decoration:underline;}
+
+.nr{
+  font-variant-numeric:tabular-nums;font-weight:750;color:var(--accent);
+  font-size:15px;padding-left:10px;border-left:4px solid transparent;
+  transition:color .12s;
+}
+.code{
+  display:inline-block;background:var(--brand-soft);color:var(--accent);
+  font-size:11px;font-weight:750;padding:3px 8px;border-radius:7px;letter-spacing:.5px;
+  border:1px solid rgba(255,47,47,.18);
+}
+.addr{color:var(--ink-2);line-height:1.5;}
+.addr.none{color:var(--faint);font-style:italic;}
+.date{font-variant-numeric:tabular-nums;color:var(--ink-2);white-space:nowrap;}
+
+/* ---------- odznaki ---------- */
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;font-size:11.5px;font-weight:750;white-space:nowrap;}
+.badge.ok{background:var(--ok-bg);color:var(--ok-ink);}
+.badge.warn{background:var(--warn-bg);color:var(--warn-ink);}
+.badge.bad{background:var(--bad-bg);color:var(--bad-ink);}
+.badge.none{background:var(--surface-2);color:var(--muted);font-weight:600;}
+.badge.hidden{background:var(--surface-2);color:var(--ink-2);font-weight:700;}
+
+/* ---------- przyciski / formularze ---------- */
+.back{
+  background:none;border:none;color:var(--accent);font-weight:700;cursor:pointer;
+  font-size:13.5px;padding:0;margin-bottom:16px;font-family:inherit;
+  display:inline-flex;align-items:center;gap:6px;
+}
+.back:hover{text-decoration:underline;}
+.site-head{padding:20px 22px;display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap;}
+.site-head .big{
+  font-size:26px;font-weight:800;font-variant-numeric:tabular-nums;
+  letter-spacing:.4px;padding-left:14px;border-left:5px solid var(--accent);
+  color:var(--accent);
+}
+.site-head .meta{flex:1;min-width:240px;}
+.site-head .meta .addr{font-size:14px;margin-top:8px;}
+
+.form{
+  display:flex;flex-wrap:wrap;gap:14px;padding:18px;align-items:flex-end;
+  background:var(--surface);border-bottom:1px solid var(--line);
+}
+.form label{
+  display:flex;flex-direction:column;gap:6px;font-size:10.5px;font-weight:750;
+  color:var(--muted);text-transform:uppercase;letter-spacing:.6px;
+}
+.form input, .form select, .land-select{
+  padding:10px 12px;border:1px solid var(--line-2);border-radius:9px;font-size:14px;
+  font-family:inherit;background:var(--input);color:var(--ink);
+  transition:border-color .14s,box-shadow .14s,background-color .25s;
+}
+.form input:focus, .form select:focus, .land-select:focus{
+  outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--brand-soft);
+}
+.form .grow{flex:1;min-width:220px;}
+.form .grow input{width:100%;}
+.btn{
+  border:1px solid var(--line-2);border-radius:9px;padding:10px 17px;
+  font-size:13.5px;font-weight:700;cursor:pointer;font-family:inherit;
+  background:var(--card);color:var(--ink);
+  transition:background .14s,transform .14s,border-color .14s,box-shadow .14s;
+}
+.btn:hover{background:var(--surface-2);transform:translateY(-1px);}
+.btn:active{transform:translateY(0);}
+.btn.primary{
+  background:linear-gradient(135deg,var(--brand),var(--brand-d));
+  border-color:transparent;color:#fff;
+  box-shadow:0 4px 12px rgba(229,35,35,.24);
+}
+.btn.primary:hover{background:linear-gradient(135deg,var(--brand-d),var(--brand));box-shadow:0 6px 18px rgba(229,35,35,.32);}
+.del{
+  background:none;border:none;color:var(--faint);cursor:pointer;font-size:16px;
+  padding:2px 7px;border-radius:6px;line-height:1;
+}
+.del:hover{background:var(--bad-bg);color:var(--bad);}
+.note{font-size:12px;color:var(--muted);padding:12px 18px;line-height:1.65;}
+.note b{color:var(--ink-2);}
+
+/* ---------- pracownicy ---------- */
+.worker-section{padding:18px;background:var(--surface);border-bottom:1px solid var(--line);}
+.ws-title{
+  font-size:10.5px;text-transform:uppercase;letter-spacing:.6px;
+  color:var(--muted);font-weight:750;margin-bottom:10px;
+}
+.worker-input-row{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:12px;}
+.worker-input-row select,
+.worker-input-row input[type=text]{
+  padding:10px 12px;border:1px solid var(--line-2);border-radius:9px;font-size:14px;
+  font-family:inherit;background:var(--input);color:var(--ink);
+}
+.worker-input-row select:focus,
+.worker-input-row input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--brand-soft);}
+.worker-input-row select{flex:0 1 260px;}
+.worker-input-row input[type=text]{flex:1;min-width:180px;}
+.worker-box{
+  min-height:60px;padding:11px;border:2px dashed var(--line-2);border-radius:11px;
+  background:var(--input);display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;
+}
+.worker-box:empty::before{
+  content:'Brak wybranych pracowników — dodaj z listy powyżej';
+  color:var(--faint);font-style:italic;font-size:13px;
+}
+.wchip{
+  display:inline-flex;align-items:center;gap:6px;
+  background:var(--brand-soft);color:var(--accent);
+  border:1px solid rgba(255,47,47,.25);
+  border-radius:999px;padding:4px 4px 4px 9px;font-size:13px;font-weight:700;
+  cursor:grab;user-select:none;transition:opacity .15s,transform .15s;
+}
+.wchip.dragging{opacity:.4;transform:scale(.95);}
+.wchip.drag-over{border-color:var(--accent);background:var(--surface-2);}
+.wchip-handle{color:var(--brand);font-size:14px;letter-spacing:-2px;pointer-events:none;}
+.wchip-name{white-space:nowrap;pointer-events:none;}
+.wchip-del{
+  background:none;border:none;width:22px;height:22px;border-radius:50%;
+  cursor:pointer;font-size:12px;color:var(--accent);
+  display:flex;align-items:center;justify-content:center;font-family:inherit;
+  pointer-events:auto;
+}
+.wchip-del:hover{background:var(--bad-bg);color:var(--bad);}
+.form-actions{
+  display:flex;gap:10px;padding:18px;background:var(--surface);flex-wrap:wrap;align-items:center;
+}
+.edit-banner{
+  background:var(--warn-bg);border-bottom:1px solid var(--warn);color:var(--warn-ink);
+  padding:11px 18px;font-size:13px;font-weight:700;
+}
+
+/* ---------- kalendarz ---------- */
+.cal{padding:18px;}
+.week-block{
+  display:grid;grid-template-columns:100px 1fr;
+  border:1px solid var(--line);border-radius:12px;
+  margin-bottom:15px;overflow:hidden;background:var(--card);
+}
+.week-block:last-child{margin-bottom:0;}
+.week-label{
+  background:var(--surface);display:flex;flex-direction:column;
+  justify-content:center;align-items:center;padding:8px;
+  border-right:1px solid var(--line);text-align:center;
+}
+.week-label .kw{font-size:15px;font-weight:800;color:var(--ink);white-space:nowrap;}
+.week-label .kw-year{font-size:11px;color:var(--muted);margin-top:3px;font-weight:650;}
+.week-days{display:flex;flex-direction:column;min-width:0;}
+.day-row{
+  display:grid;grid-template-columns:180px 1fr 200px;
+  padding:9px 15px;border-bottom:1px solid var(--line);
+  cursor:pointer;align-items:center;min-height:46px;gap:12px;
+  transition:background .12s;
+}
+.day-row:last-child{border-bottom:none;}
+.day-row:hover{background:var(--brand-soft);}
+.day-row.empty{color:var(--muted);}
+.day-row.sunday, .day-row.holiday{color:var(--row-color,var(--bad));font-weight:800;}
+.day-row.holiday{font-style:italic;}
+.day-row.sunday .day-date, .day-row.holiday .day-date{font-weight:800;}
+.day-row.selected{background:var(--brand-soft);box-shadow:inset 3px 0 0 var(--accent);}
+.day-row.selected:hover{background:var(--brand-soft);}
+.day-date{font-variant-numeric:tabular-nums;font-weight:650;}
+.day-date .date-main{white-space:nowrap;}
+.day-date .wd{font-size:11px;color:var(--muted);margin-left:6px;font-weight:650;}
+.day-row.sunday .day-date .wd,
+.day-row.holiday .day-date .wd{color:inherit;opacity:.7;}
+.holiday-note{
+  display:block;font-size:10px;font-weight:400;font-style:italic;
+  color:var(--muted);line-height:1.3;margin-top:3px;white-space:normal;
+}
+.holiday-note.holiday-info{color:var(--faint);font-size:9.5px;}
+.day-works{
+  color:var(--ink-2);line-height:1.4;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
+  overflow:hidden;white-space:pre-line;word-break:break-word;font-size:13px;
+}
+.day-row.empty .day-works{color:var(--faint);}
+.day-works .works-empty{color:var(--faint);font-style:italic;font-weight:400;}
+.day-workers{
+  color:var(--muted);font-size:12px;line-height:1.4;
+  white-space:pre-line;word-break:break-word;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+}
+.day-row.sunday .day-workers,
+.day-row.holiday .day-workers{color:inherit;opacity:.85;}
+
+/* ---------- wykres ---------- */
+.chart-note{font-size:13px;color:var(--muted);padding:14px 18px;line-height:1.7;}
+.chart-note b{color:var(--ink);}
+.chart-scroll{overflow-x:auto;overflow-y:hidden;padding:10px 18px 6px;scrollbar-color:var(--line-2) transparent;}
+.chart-scroll::-webkit-scrollbar{height:8px;}
+.chart-scroll::-webkit-scrollbar-thumb{background:var(--line-2);border-radius:4px;}
+.chart-cols{display:flex;gap:9px;align-items:flex-end;min-width:min-content;padding-bottom:2px;}
+.chart-col{
+  flex:0 0 56px;display:flex;flex-direction:column;align-items:center;
+  cursor:pointer;user-select:none;
+}
+.chart-plot{
+  width:100%;height:300px;display:flex;align-items:flex-end;position:relative;
+  border-bottom:2px solid var(--line-2);
+  background:repeating-linear-gradient(to top,
+    transparent 0, transparent 59px, var(--surface-2) 59px, var(--surface-2) 60px);
+}
+.chart-bar{
+  width:100%;min-height:4px;border-radius:8px 8px 2px 2px;position:relative;
+  background:var(--bar,var(--brand));
+  background:linear-gradient(180deg,var(--bar,var(--brand)),color-mix(in srgb,var(--bar,var(--brand)) 72%,#0b1020));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.32),0 4px 12px rgba(0,0,0,.12);
+  transition:filter .12s,transform .12s;
+}
+.chart-col:hover .chart-bar{filter:brightness(1.12);transform:translateY(-4px);}
+.chart-bar::after{
+  content:attr(data-tip);
+  position:absolute;left:50%;top:7px;transform:translateX(-50%);
+  font-size:9px;font-weight:800;color:#fff;white-space:nowrap;
+  opacity:0;transition:opacity .12s;pointer-events:none;
+  font-variant-numeric:tabular-nums;
+}
+.chart-col:hover .chart-bar::after{opacity:1;}
+.chart-bar.no-data{
+  background:repeating-linear-gradient(45deg,var(--surface-2),var(--surface-2) 5px,var(--surface) 5px,var(--surface) 10px);
+  box-shadow:none;
+}
+.chart-bar.no-data::after{color:var(--muted);}
+.chart-label{
+  margin-top:10px;font-size:11px;font-weight:800;color:var(--ink);
+  font-variant-numeric:tabular-nums;letter-spacing:-.2px;white-space:nowrap;
+  transition:color .12s;
+}
+.chart-col:hover .chart-label{color:var(--accent);}
+.chart-col.no-data .chart-label{color:var(--faint);}
+.chart-col.active-chart .chart-bar{outline:3px solid var(--brand);outline-offset:2px;}
+.chart-legend{
+  display:flex;gap:18px;flex-wrap:wrap;align-items:center;
+  padding:13px 18px;font-size:12px;color:var(--muted);
+  border-top:1px solid var(--line);background:var(--surface);
+}
+.chart-legend b{color:var(--ink);font-variant-numeric:tabular-nums;}
+.chart-legend .swatch{
+  display:inline-block;width:10px;height:10px;border-radius:3px;
+  background:var(--brand);margin-right:6px;vertical-align:-1px;
+}
+.chart-legend .swatch.empty{
+  background:repeating-linear-gradient(45deg,var(--surface-2),var(--surface-2) 3px,var(--surface) 3px,var(--surface) 6px);
+}
+
+/* ---------- admin: przełączniki i kolory ---------- */
+.switch{position:relative;display:inline-block;width:38px;height:21px;cursor:pointer;}
+.switch input{opacity:0;width:0;height:0;position:absolute;}
+.slider{
+  position:absolute;inset:0;background:var(--line-2);border-radius:999px;
+  transition:background .18s;
+}
+.slider::before{
+  content:'';position:absolute;left:3px;top:3px;width:15px;height:15px;
+  background:#fff;border-radius:50%;transition:transform .18s;
+  box-shadow:0 1px 3px rgba(0,0,0,.3);
+}
+.switch input:checked + .slider{background:var(--ok);}
+.switch input:checked + .slider::before{transform:translateX(17px);}
+.color-cell{display:flex;align-items:center;gap:6px;}
+.color-dot{width:14px;height:14px;border-radius:4px;border:1px solid var(--line-2);display:inline-block;}
+.color-input{width:28px;height:26px;padding:0;border:none;background:none;cursor:pointer;}
+.land-select{padding:6px 8px;font-size:12px;cursor:pointer;min-width:76px;}
+
+/* ---------- dolny pasek ---------- */
+footer.tabs-bar{
+  display:flex;align-items:stretch;background:#0d1424;color:#fff;
+  flex-shrink:0;height:56px;box-shadow:0 -3px 16px rgba(0,0,0,.22);z-index:10;
+  border-top:1px solid rgba(255,255,255,.06);
+}
+.tabs{display:flex;overflow-x:auto;flex:1;gap:4px;padding:8px 10px;scrollbar-width:thin;}
+.tabs::-webkit-scrollbar{height:6px;}
+.tabs::-webkit-scrollbar-thumb{background:#334155;border-radius:3px;}
+.tab{
+  position:relative;background:transparent;border:1px solid transparent;color:#cbd5e1;
+  padding:0 15px 0 27px;border-radius:9px;
+  font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap;font-family:inherit;
+  font-variant-numeric:tabular-nums;transition:background .14s,color .14s,border-color .14s;
+}
+.tab::before{
+  content:'';position:absolute;left:13px;top:50%;transform:translateY(-50%);
+  width:7px;height:7px;border-radius:50%;background:var(--c,#64748b);
+  box-shadow:0 0 0 2px rgba(255,255,255,.07);
+}
+.tab.dash{padding-left:15px;}
+.tab.dash::before{display:none;}
+.tab:hover{background:#1b2740;color:#fff;}
+.tab.active{
+  background:linear-gradient(135deg,var(--brand),var(--brand-d));
+  border-color:rgba(255,255,255,.2);color:#fff;
+  box-shadow:0 3px 12px rgba(229,35,35,.3);
+}
+.chart-tab svg{display:inline-block;vertical-align:-2px;margin-right:7px;}
+.admin-pin{
+  background:#172238;color:#cbd5e1;border:none;padding:0 20px;font-size:13px;
+  font-weight:700;cursor:pointer;font-family:inherit;
+  border-left:1px solid rgba(255,255,255,.09);
+  transition:background .14s,color .14s;
+}
+.admin-pin:hover{background:#243250;color:#fff;}
+.admin-pin.active{background:linear-gradient(135deg,var(--brand),var(--brand-d));color:#fff;}
+
+.help{
+  font-size:12px;color:var(--muted);background:var(--surface);
+  padding:12px 18px;line-height:1.7;
+}
+.help code{
+  background:var(--surface-2);padding:2px 6px;border-radius:5px;font-size:11px;
+  color:var(--ink-2);font-family:ui-monospace,Menlo,monospace;
+}
+
+/* ---------- responsywność ---------- */
+@media (max-width:900px){
+  .brand .sub{display:none;}
+  .header-clock .d{display:none;}
+}
+@media (max-width:760px){
+  header.top{padding:11px 14px;gap:10px;}
+  .brand-logo{width:40px;height:40px;border-radius:11px;}
+  .brand h1{font-size:16px;}
+  .header-right{gap:8px;}
+  .header-clock{padding-left:10px;}
+  .header-clock .t{font-size:16px;}
+  main{padding:14px;}
+  .day-row{grid-template-columns:1fr;gap:5px;padding:11px 14px;}
+  .week-block{grid-template-columns:76px 1fr;}
+  .worker-input-row select{flex:1 1 100%;}
+  .site-head .big{font-size:21px;}
+  .chart-plot{height:240px;}
+}
+
+</style>
+<script>
+/* wczesne ustawienie motywu – bez mrugnięcia przy starcie */
+(function(){
+  try{
+    var t = localStorage.getItem('budowy_theme') || 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  }catch(e){}
+})();
+</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <img class="brand-logo" src="data:image/png;base64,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" alt="Logo">
+    <div>
+      <h1>Dashboard Budów</h1>
+      <div class="sub">lista budów · wpisy tygodniowe · kalendarz · wykres · import CSV</div>
+    </div>
+  </div>
+  <div class="header-right">
+    <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" aria-label="Zmień motyw" title="Motyw"></button>
+    <div class="header-clock" id="clock"></div>
+  </div>
+</header>
+
+<main id="main"></main>
+
+<footer class="tabs-bar">
+  <div class="tabs" id="tabs"></div>
+  <button class="admin-pin" id="admin-pin" onclick="openAdmin()">⚙ Admin</button>
+</footer>
+
+<script>
+/* =========================================================
+   1. DANE STARTOWE
+   ========================================================= */
+const STORAGE_KEY = 'budowy_proto_v1';
+
+const PALETTE = [
+  '#2563eb','#16a34a','#dc2626','#f59e0b','#8b5cf6','#ec4899',
+  '#0891b2','#65a30d','#ea580c','#7c3aed','#0d9488','#be123c'
+];
+
+const RAW_SITES = [
+  ["210040","RUP","Erweiterung Rupprechtgymnasium, Albrechtstrasse 4-7, 80636 München"],
+  ["210400","LKL","Klinikum Landshut, Robert-Koch-Str. 1, 84028 Landshut"],
+  ["220200","BAY","Schulzentrum Bayernkaserne NORD, Heidemannstr. 60, 80939 München"],
+  ["230080","KSF","Karlsfeld Gymnasium, Bayernwerkstraße, 85757 Karlsfeld"],
+  ["230100","KGM","Karlsgymnasium München, Am Stadtpark 21, 81243 München"],
+  ["230130","TAU",""],
+  ["230150","TRI",""],
+  ["230180","PAS","Grundschule, Passauer Straße, 81369 München"],
+  ["230200","FMS","FMS, Franz-Mader-Straße, 80992 München"],
+  ["230250","TRE",""],
+  ["230290","NEU",""],
+  ["240120","FOS",""],
+  ["240140","RKJ",""],
+  ["240160","LGR",""],
+  ["240240","BBZ",""],
+  ["240180","FJS","Kiel FJS-Schule, Langenbeckstraße 65, 24103 Kiel"],
+  ["240200","FJS","Kiel FJS-Schule, Langenbeckstraße 65, 24103 Kiel"],
+  ["240150","WSC","Weißensee Campus, Weißenseestraße 45, 81539 München"],
+  ["250120","GER","Germering Kirchenschule, Kirchenstraße 1, 82110 Germering"],
+  ["240040","LIM","Grundschule Limesstraße, Limesstraße 38, 81243 München"],
+  ["250080","MNH","Mannheim Universität, Bismarckstraße 10, 68159 Mannheim"],
+  ["250130","FRA","Diesterwegschule Frankfurt, Am Mühlgarten 5-7, 60431 Frankfurt am Main"],
+  ["250110","LER","München Lerchenauerstraße, Lerchenauer Straße 279, 80955 München"],
+  ["240280","BIT","Bitburg Grundschule, Borenweg 9, 54634 Bitburg"],
+  ["250140","TRR","TRR Trier Feuerwache, Südallee / Kaiserstraße, 54290 Trier"],
+  ["250260","GPK","Schule Gröben, Maximilianstraße 31, 82467 Garmisch-Partenkirchen"],
+  ["260020","RMK",""],
+  ["210050","RUP","Erweiterung Rupprechtgymnasium, Albrechtstrasse 4-7, 80636 München"]
+];
+
+/* =========================================================
+   2. POMOCNICZE
+   ========================================================= */
+const pad = n => String(n).padStart(2,'0');
+const dateToStr = d => d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const todayStr = () => dateToStr(new Date());
+function daysAgoStr(n){ const d = new Date(); d.setDate(d.getDate()-n); return dateToStr(d); }
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+const WEEKDAYS_PL = ['niedz.','pon.','wt.','śr.','czw.','pt.','sob.'];
+
+function formatDateDDMMYYYY(dateStr){
+  if(!dateStr) return '';
+  const p = dateStr.split('-');
+  return p[2] + '.' + p[1] + '.' + p[0];
+}
+
+const WORKER_SPLIT = /[,;\/&\n]+/;
+function parseWorkers(raw){
+  if(raw == null) return [];
+  const s = String(raw).trim();
+  if(!s) return [];
+  if(/^\d+$/.test(s)) return [];
+  return s.split(WORKER_SPLIT)
+          .map(x => x.replace(/\s+/g,' ').trim())
+          .filter(Boolean)
+          .filter(x => !/^\d+$/.test(x));
+}
+
+/* =========================================================
+   2a. BUNDESLAND – MAPOWANIE PLZ → LAND
+   ========================================================= */
+const PLZ_PREFIX_TO_LAND = {
+  '01':'SN','02':'SN','03':'SN','04':'SN','05':'SN','06':'ST','07':'TH','08':'SN','09':'SN',
+  '10':'BE','11':'BE','12':'BE','13':'BE','14':'BE',
+  '15':'BB','16':'BB','17':'MV','18':'MV','19':'MV',
+  '20':'HH','21':'HH','22':'HH',
+  '23':'SH','24':'SH','25':'SH',
+  '26':'NI','27':'HB','28':'HB','29':'NI',
+  '30':'NI','31':'NI','32':'NI','33':'NI','34':'NI','35':'NI','36':'NI','37':'NI','38':'NI',
+  '39':'ST',
+  '40':'NW','41':'NW','42':'NW','43':'NW','44':'NW','45':'NW','46':'NW','47':'NW','48':'NW','49':'NW',
+  '50':'NW','51':'NW','52':'NW','53':'NW',
+  '54':'RP','55':'RP','56':'RP',
+  '57':'NW','58':'NW','59':'NW',
+  '60':'HE','61':'HE','62':'HE','63':'HE','64':'HE','65':'HE',
+  '66':'SL','67':'SL',
+  '68':'BW','69':'BW',
+  '70':'BW','71':'BW','72':'BW','73':'BW','74':'BW','75':'BW','76':'BW','77':'BW','78':'BW','79':'BW',
+  '80':'BY','81':'BY','82':'BY','83':'BY','84':'BY','85':'BY','86':'BY','87':'BY',
+  '88':'BW','89':'BW',
+  '90':'BY','91':'BY','92':'BY','93':'BY','94':'BY','95':'BY','96':'BY','97':'BY',
+  '98':'TH','99':'TH'
+};
+
+const CITY_TO_LAND = {
+  'münchen':'BY','landshut':'BY','karlsfeld':'BY','germering':'BY','garmisch':'BY',
+  'kiel':'SH','mannheim':'BW','frankfurt':'HE','bitburg':'RP','trier':'RP'
+};
+
+const BUNDESLAND_NAMES = {
+  BW:'Badenia-Wirtembergia', BY:'Bawaria', BE:'Berlin', BB:'Brandenburgia',
+  HB:'Brema', HH:'Hamburg', HE:'Hesja', MV:'Meklemburgia-Pomorze Przednie',
+  NI:'Dolna Saksonia', NW:'Nadrenia Północna-Westfalia', RP:'Nadrenia-Palatynat',
+  SL:'Saara', SN:'Saksonia', ST:'Saksonia-Anhalt', SH:'Szlezwik-Holsztyn', TH:'Turyngia'
+};
+
+function detectBundesland(addr){
+  if(!addr) return null;
+  const plz = String(addr).match(/\b(\d{5})\b/);
+  if(plz){
+    const prefix = plz[1].slice(0, 2);
+    if(PLZ_PREFIX_TO_LAND[prefix]) return PLZ_PREFIX_TO_LAND[prefix];
+  }
+  const lower = String(addr).toLowerCase();
+  for(const city in CITY_TO_LAND){
+    if(lower.includes(city)) return CITY_TO_LAND[city];
+  }
+  return null;
+}
+
+/* =========================================================
+   3. STAN
+   ========================================================= */
+let sites = loadSites();
+let state = { view:'dashboard', key:null, sortKey:'nr', sortDir:'asc' };
+let formState = { date: todayStr(), works:'', editingId:null };
+let selectedWorkers = [];
+let csvState = null;
+let adminReturn = null;   /* widok, do którego wracamy po zamknięciu panelu admina */
+
+function loadSites(){
+  let arr;
+  try{
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if(saved) arr = JSON.parse(saved);
+  }catch(e){}
+  if(!arr){
+    arr = RAW_SITES.map(([nr,code,address]) => ({
+      nr, code, address, active:true, entries:[]
+    }));
+  }
+  arr.forEach((s, i) => {
+    if(s.active === undefined) s.active = true;
+    if(!s.color) s.color = PALETTE[i % PALETTE.length];
+    if(!Array.isArray(s.entries)) s.entries = [];
+    if(s.bundesland === undefined){
+      s.bundesland = detectBundesland(s.address) || '';
+    }
+    s.entries.forEach(e => {
+      if(!e.workerList) e.workerList = parseWorkers(e.workers);
+    });
+  });
+  return arr;
+}
+function save(){
+  try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(sites)); }catch(e){}
+}
+const keyOf = s => s.nr + '|' + s.code;
+const visibleSites = () => sites.filter(s => s.active);
+
+/* =========================================================
+   4. DATY / TYGODNIE
+   ========================================================= */
+function isoWeek(dateStr){
+  const d = new Date(dateStr + 'T00:00:00');
+  const t = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
+  const dayNum = t.getUTCDay() || 7;
+  t.setUTCDate(t.getUTCDate() + 4 - dayNum);
+  const yearStart = new Date(Date.UTC(t.getUTCFullYear(), 0, 1));
+  return Math.ceil((((t - yearStart) / 86400000) + 1) / 7);
+}
+function isoWeekYear(dateStr){
+  const d = new Date(dateStr + 'T00:00:00');
+  const t = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
+  const dayNum = t.getUTCDay() || 7;
+  t.setUTCDate(t.getUTCDate() + 4 - dayNum);
+  return t.getUTCFullYear();
+}
+function daysSince(dateStr){
+  const d = new Date(dateStr + 'T00:00:00');
+  const today = new Date(); today.setHours(0,0,0,0);
+  return Math.round((today - d) / 86400000);
+}
+function lastEntry(site){
+  if(!site.entries.length) return null;
+  return site.entries.slice().sort((a,b)=> b.date.localeCompare(a.date))[0];
+}
+function agoBadge(dateStr){
+  if(!dateStr) return '<span class="badge none">brak wpisów</span>';
+  const n = daysSince(dateStr);
+  if(n < 0)  return '<span class="badge ok">za '+Math.abs(n)+' dni</span>';
+  let cls = 'ok';
+  if(n > 30) cls = 'bad';
+  else if(n > 14) cls = 'warn';
+  const txt = n === 0 ? 'dziś' : n === 1 ? '1 dzień temu' : n + ' dni temu';
+  return '<span class="badge '+cls+'">'+txt+'</span>';
+}
+function sortSites(list){
+  const key = state.sortKey;
+  const dir = state.sortDir === 'asc' ? 1 : -1;
+  const arr = list.slice();
+  arr.sort((a, b) => {
+    if(key === 'nr') return a.nr.localeCompare(b.nr) * dir;
+    if(key === 'last'){
+      const la = lastEntry(a) ? lastEntry(a).date : '';
+      const lb = lastEntry(b) ? lastEntry(b).date : '';
+      if(!la && !lb) return 0;
+      if(!la) return 1;
+      if(!lb) return -1;
+      return la.localeCompare(lb) * dir;
+    }
+    if(key === 'days'){
+      const la = lastEntry(a) ? lastEntry(a).date : '';
+      const lb = lastEntry(b) ? lastEntry(b).date : '';
+      if(!la && !lb) return 0;
+      if(!la) return 1;
+      if(!lb) return -1;
+      return (daysSince(la) - daysSince(lb)) * dir;
+    }
+    return 0;
+  });
+  return arr;
+}
+function sortArrow(k){
+  if(state.sortKey !== k) return '<span class="sort-ind">↕</span>';
+  return state.sortDir === 'asc'
+    ? '<span class="sort-ind">▲</span>'
+    : '<span class="sort-ind">▼</span>';
+}
+
+/* ---- święta ---- */
+function getEasterSunday(year){
+  const a = year % 19, b = Math.floor(year / 100), c = year % 100;
+  const d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25);
+  const g = Math.floor((b - f + 1) / 3);
+  const h = (19 * a + b - d - g + 15) % 30;
+  const i = Math.floor(c / 4), k = c % 4;
+  const l = (32 + 2 * e + 2 * i - h - k) % 7;
+  const m = Math.floor((a + 11 * h + 22 * l) / 451);
+  const month = Math.floor((h + l - 7 * m + 114) / 31);
+  const day = ((h + l - 7 * m + 114) % 31) + 1;
+  return new Date(year, month - 1, day);
+}
+function addDaysToDate(d, n){
+  const r = new Date(d); r.setDate(r.getDate() + n); return r;
+}
+function addDaysToStr(dateStr, n){
+  const d = new Date(dateStr + 'T00:00:00');
+  d.setDate(d.getDate() + n);
+  return dateToStr(d);
+}
+
+const _deHolidayCache = {};
+function getGermanHolidaysForYear(year){
+  if(_deHolidayCache[year]) return _deHolidayCache[year];
+  const map = {};
+  const add = (date, name, lands) => {
+    map[date] = { name, lands }; // lands: null = wszystkie landy, array = wybrane
+  };
+  const easter = getEasterSunday(year);
+  const easterStr = dateToStr(easter);
+
+  // Ogólnokrajowe
+  add(year + '-01-01', 'Neujahr', null);
+  add(addDaysToStr(easterStr, -2), 'Karfreitag', null);
+  add(addDaysToStr(easterStr, 1), 'Ostermontag', null);
+  add(year + '-05-01', 'Tag der Arbeit', null);
+  add(addDaysToStr(easterStr, 39), 'Christi Himmelfahrt', null);
+  add(addDaysToStr(easterStr, 50), 'Pfingstmontag', null);
+  add(year + '-10-03', 'Tag der Deutschen Einheit', null);
+  add(year + '-12-25', '1. Weihnachtstag', null);
+  add(year + '-12-26', '2. Weihnachtstag', null);
+
+  // Regionalne
+  add(year + '-01-06', 'Heilige Drei Könige', ['BW','BY','ST']);
+  add(year + '-03-08', 'Internationaler Frauentag', ['BE','MV']);
+  add(addDaysToStr(easterStr, 60), 'Fronleichnam', ['BW','BY','HE','NW','RP','SL']);
+  add(year + '-08-15', 'Mariä Himmelfahrt', ['SL']);
+  add(year + '-10-31', 'Reformationstag', ['BB','HB','HH','MV','NI','SN','ST','SH','TH']);
+  add(year + '-11-01', 'Allerheiligen', ['BW','BY','NW','RP','SL']);
+
+  // Buß- und Bettag – środa przed 23 listopada
+  {
+    let d = new Date(year, 10, 22);
+    while(d.getDay() !== 3) d.setDate(d.getDate() - 1);
+    add(dateToStr(d), 'Buß- und Bettag', ['SN']);
+  }
+
+  _deHolidayCache[year] = map;
+  return map;
+}
+
+const _plHolidayCache = {};
+function getPolishHolidaysForYear(year){
+  if(_plHolidayCache[year]) return _plHolidayCache[year];
+  const map = {};
+  const add = (date, name) => { map[date] = { name }; };
+  const easter = getEasterSunday(year);
+  const easterStr = dateToStr(easter);
+
+  add(year + '-01-01', 'Nowy Rok');
+  add(year + '-01-06', 'Trzech Króli (Objawienie Pańskie)');
+  add(addDaysToStr(easterStr, 1), 'Poniedziałek Wielkanocny');
+  add(year + '-05-01', 'Święto Pracy');
+  add(year + '-05-03', 'Święto Konstytucji 3 Maja');
+  add(addDaysToStr(easterStr, 60), 'Boże Ciało');
+  add(year + '-08-15', 'Wniebowzięcie NMP');
+  add(year + '-11-01', 'Wszystkich Świętych');
+  add(year + '-11-11', 'Narodowe Święto Niepodległości');
+  add(year + '-12-25', 'Boże Narodzenie (I dzień)');
+  add(year + '-12-26', 'Boże Narodzenie (II dzień)');
+
+  _plHolidayCache[year] = map;
+  return map;
+}
+
+function getDateInfo(dateStr, bundesland){
+  const d = new Date(dateStr + 'T00:00:00');
+  const info = { type: null, holidays: [] };
+
+  if(d.getDay() === 0){
+    info.type = 'sunday';
+    return info;
+  }
+
+  const year = d.getFullYear();
+  const de = getGermanHolidaysForYear(year)[dateStr];
+  const pl = getPolishHolidaysForYear(year)[dateStr];
+
+  if(de){
+    const applicable = de.lands === null || (bundesland && de.lands.includes(bundesland));
+    info.holidays.push({
+      source: 'DE',
+      name: de.name,
+      scope: de.lands === null ? 'wszystkie landy' : de.lands.join(','),
+      lands: de.lands,
+      applicable: applicable
+    });
+    if(applicable) info.type = 'holiday';
+  }
+
+  if(pl){
+    info.holidays.push({
+      source: 'PL',
+      name: pl.name,
+      applicable: true
+    });
+    info.type = 'holiday';
+  }
+
+  return info;
+}
+
+/* ---- pracownicy globalnie, sortowani po dacie ostatniego wpisu ---- */
+function getWorkersByRecency(){
+  const map = new Map();
+  sites.forEach(s => s.entries.forEach(e => {
+    (e.workerList || parseWorkers(e.workers)).forEach(n => {
+      const prev = map.get(n);
+      if(!prev || e.date > prev) map.set(n, e.date);
+    });
+  }));
+  return [...map.entries()]
+    .sort((a,b) => b[1].localeCompare(a[1]))
+    .map(([n]) => n);
+}
+
+/* =========================================================
+   5. NAWIGACJA
+   ========================================================= */
+const mainEl = document.getElementById('main');
+const tabsEl = document.getElementById('tabs');
+const pinEl  = document.getElementById('admin-pin');
+
+function goDashboard(){
+  adminReturn = null;
+  state.view='dashboard'; state.key=null;
+  formState = { date: todayStr(), works:'', editingId:null };
+  selectedWorkers = [];
+  render(); mainEl.scrollTop = 0;
+}
+function openSite(key){
+  adminReturn = null;
+  state.view='site'; state.key=key;
+  formState = { date: todayStr(), works:'', editingId:null };
+  selectedWorkers = [];
+  render(); mainEl.scrollTop = 0;
+}
+function goChart(){
+  adminReturn = null;
+  state.view='chart'; state.key=null;
+  formState = { date: todayStr(), works:'', editingId:null };
+  selectedWorkers = [];
+  render(); mainEl.scrollTop = 0;
+}
+function openAdmin(){
+  if(state.view === 'admin'){ closeAdmin(); return; }
+  adminReturn = { view: state.view, key: state.key };
+  state.view='admin'; state.key=null; csvState=null;
+  render(); mainEl.scrollTop = 0;
+}
+function closeAdmin(){
+  const back = adminReturn || { view:'dashboard', key:null };
+  adminReturn = null;
+  state.view = back.view;
+  state.key  = back.key;
+  csvState = null;
+  /* budowa mogła zostać ukryta w panelu admina – wtedy wracamy na dashboard */
+  if(state.view === 'site' && !sites.some(s => s.active && keyOf(s) === state.key)){
+    state.view = 'dashboard'; state.key = null;
+  }
+  render(); mainEl.scrollTop = 0;
+}
+function setSort(k){
+  if(state.sortKey === k){
+    state.sortDir = state.sortDir === 'asc' ? 'desc' : 'asc';
+  } else {
+    state.sortKey = k;
+    state.sortDir = (k === 'last') ? 'desc' : 'asc';
+  }
+  render();
+}
+
+/* =========================================================
+   6. RENDER – rozgałęzienie
+   ========================================================= */
+function render(){
+  const st = mainEl.scrollTop;
+  renderTabs();
+  if(state.view === 'dashboard') renderDashboard();
+  else if(state.view === 'site')  renderSite();
+  else if(state.view === 'chart')  renderChart();
+  else if(state.view === 'admin')  renderAdmin();
+  mainEl.scrollTop = st;
+}
+
+/* ---- 6a. zakładki ---- */
+function renderTabs(){
+  const visible = visibleSites();
+  let html = '<button class="tab dash chart-tab '+(state.view==='chart'?'active':'')+'" onclick="goChart()" title="Wykres ostatnich wpisów">'
+           + '<svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">'
+           + '<rect x="1" y="9" width="3.4" height="6" rx="1"/>'
+           + '<rect x="6.3" y="5" width="3.4" height="10" rx="1"/>'
+           + '<rect x="11.6" y="1" width="3.4" height="14" rx="1"/>'
+           + '</svg>Wykres</button>';
+  html += '<button class="tab dash '+(state.view==='dashboard'?'active':'')+'" onclick="goDashboard()">📊 Dashboard</button>';
+  html += visible.map(s => {
+    const k = keyOf(s);
+    const active = (state.view==='site' && state.key===k) ? 'active' : '';
+    return '<button class="tab '+active+'" style="--c:'+s.color+'" title="'+esc(s.code)+'" onclick="openSite(\''+k+'\')">'+s.nr+'</button>';
+  }).join('');
+  tabsEl.innerHTML = html;
+  pinEl.classList.toggle('active', state.view === 'admin');
+  pinEl.title = state.view === 'admin' ? 'Zamknij panel admina' : 'Otwórz panel admina';
+  const activeTab = tabsEl.querySelector('.tab.active');
+  if(activeTab){
+    tabsEl.scrollLeft = activeTab.offsetLeft - tabsEl.clientWidth/2 + activeTab.clientWidth/2;
+  }
+}
+
+/* ---- 6b. dashboard ---- */
+function renderDashboard(){
+  const visible = sortSites(visibleSites());
+  const hiddenCount = sites.length - visibleSites().length;
+
+  const rows = visible.length
+    ? visible.map(s => {
+        const le = lastEntry(s);
+        const k = keyOf(s);
+        return `
+          <tr class="clickable" onclick="openSite('${k}')">
+            <td><span class="nr" style="border-left-color:${s.color};color:${s.color}">${s.nr}</span></td>
+            <td><span class="code">${esc(s.code)}</span></td>
+            <td><div class="addr ${s.address?'':'none'}">${s.address ? esc(s.address) : '— brak adresu —'}</div></td>
+            <td class="date">${le ? le.date : '—'}</td>
+            <td>${agoBadge(le ? le.date : null)}</td>
+          </tr>`;
+      }).join('')
+    : '<tr><td colspan="5" class="empty">Brak aktywnych budów. <a href="#" onclick="openAdmin();return false;">Przejdź do panelu admina</a>.</td></tr>';
+
+  const hiddenInfo = hiddenCount > 0
+    ? ` · <a href="#" onclick="openAdmin();return false;" style="color:var(--accent);font-weight:700;text-decoration:none">${hiddenCount} ukrytych</a>`
+    : '';
+
+  mainEl.innerHTML = `
+    <div class="wrap">
+      <div class="card">
+        <h2>Lista budów <span class="cnt">(${visibleSites().length} aktywnych${hiddenInfo})</span></h2>
+        <table class="tbl">
+          <thead>
+            <tr>
+              <th class="sortable ${state.sortKey==='nr'?'active-sort':''}" style="width:120px" onclick="setSort('nr')">Numer ${sortArrow('nr')}</th>
+              <th style="width:80px">Skrót</th>
+              <th>Adres</th>
+              <th class="sortable ${state.sortKey==='last'?'active-sort':''}" style="width:150px" onclick="setSort('last')">Ostatni wpis ${sortArrow('last')}</th>
+              <th class="sortable ${state.sortKey==='days'?'active-sort':''}" style="width:160px" onclick="setSort('days')">Dni od wpisu ${sortArrow('days')}</th>
+            </tr>
+          </thead>
+          <tbody>${rows}</tbody>
+        </table>
+        <div class="note">Kliknij numer budowy, aby zobaczyć wpisy. Kliknij nagłówek kolumny, aby zmienić sortowanie.</div>
+      </div>
+    </div>`;
+}
+
+/* ---- 6b-2. wykres aktywności ---- */
+function renderChart(){
+  const all = visibleSites().map(s => ({ s, le: lastEntry(s) }));
+  const dated = all.filter(x => x.le)
+    .map(x => ({ ...x, t: new Date(x.le.date + 'T00:00:00').getTime() }))
+    .sort((a, b) => a.t - b.t || a.s.nr.localeCompare(b.s.nr));
+  const undated = all.filter(x => !x.le)
+    .sort((a, b) => a.s.nr.localeCompare(b.s.nr));
+  const ordered = undated.concat(dated);
+
+  if(!ordered.length){
+    mainEl.innerHTML = `
+      <div class="wrap">
+        <div class="card">
+          <h2>Wykres aktywności budów</h2>
+          <div class="chart-note">Brak aktywnych budów. <a href="#" onclick="openAdmin();return false;">Przejdź do panelu admina</a>.</div>
+        </div>
+      </div>`;
+    return;
+  }
+
+  const times = dated.map(x => x.t);
+  const minT = times.length ? Math.min(...times) : 0;
+  const maxT = times.length ? Math.max(...times) : 0;
+  const span = maxT - minT;
+
+  const cols = ordered.map(x => {
+    const k = keyOf(x.s);
+    const hasData = !!x.le;
+    const pct = hasData ? (span === 0 ? 100 : Math.max(8, Math.round((x.t - minT) / span * 100))) : 4;
+    const tip = hasData ? formatDateDDMMYYYY(x.le.date) : 'brak wpisów';
+    const title = x.s.nr + ' — ' + x.s.code + ' — ostatni wpis: ' +
+                  (hasData ? x.le.date + ' (' + agoBadge(x.le.date).replace(/<[^>]+>/g,'') + ')' : 'brak');
+    const active = (state.view === 'site' && state.key === k) ? ' active-chart' : '';
+    return `
+      <div class="chart-col${hasData ? '' : ' no-data'}${active}"
+           onclick="openSite('${k}')" title="${esc(title)}">
+        <div class="chart-plot">
+          <div class="chart-bar${hasData ? '' : ' no-data'}"
+               style="height:${pct}%;--bar:${x.s.color}" data-tip="${tip}"></div>
+        </div>
+        <div class="chart-label">${esc(x.s.nr)}</div>
+      </div>`;
+  }).join('');
+
+  const rangeInfo = times.length
+    ? `Zakres: <b>${formatDateDDMMYYYY(dateToStr(new Date(minT)))}</b> – <b>${formatDateDDMMYYYY(dateToStr(new Date(maxT)))}</b>`
+    : `Brak wpisów do porównania`;
+
+  mainEl.innerHTML = `
+    <div class="wrap">
+      <div class="card">
+        <h2>Wykres aktywności budów <span class="cnt">(${ordered.length} budów · ${dated.length} z wpisami)</span></h2>
+        <div class="chart-note">
+          Wysokość słupka pokazuje <b>datę ostatniego wpisu</b> &mdash; im późniejsza data, tym wyższy słupek.
+          Kliknij <b>numer</b> pod słupkiem, aby przejść do budowy. Najedź na słupek, aby zobaczyć dokładną datę.
+        </div>
+        <div class="chart-scroll"><div class="chart-cols">${cols}</div></div>
+        <div class="chart-legend">
+          <span><span class="swatch"></span>data ostatniego wpisu</span>
+          <span><span class="swatch empty"></span>brak wpisów</span>
+          <span>${rangeInfo}</span>
+          <span>Ustawiono: <b>${dated.length}</b> z wpisami, <b>${undated.length}</b> bez wpisów</span>
+        </div>
+      </div>
+    </div>`;
+}
+
+/* ---- 6c. widok budowy ---- */
+function renderSite(){
+  const site = sites.find(s => keyOf(s) === state.key);
+  if(!site || !site.active){ goDashboard(); return; }
+
+  if(formState.editingId && !site.entries.find(e => e.id === formState.editingId)){
+    formState = { date: todayStr(), works:'', editingId:null };
+    selectedWorkers = [];
+  }
+
+  const le = lastEntry(site);
+
+  mainEl.innerHTML = `
+    <div class="wrap">
+      <button class="back" onclick="goDashboard()">← Powrót do dashboardu</button>
+
+      <div class="card site-head">
+        <div>
+          <div class="big" style="border-left-color:${site.color};color:${site.color}">${site.nr}</div>
+          <div style="margin-top:6px"><span class="code">${esc(site.code)}</span></div>
+        </div>
+        <div class="meta">
+          <div class="addr ${site.address?'':'none'}">${site.address ? esc(site.address) : '— brak adresu —'}</div>
+          <div style="margin-top:10px;font-size:13px;color:var(--muted)">
+            Ostatni wpis: <b>${le ? le.date : '—'}</b> &nbsp; ${agoBadge(le ? le.date : null)}
+            ${site.bundesland ? ' &nbsp;·&nbsp; Land: <b>'+site.bundesland+'</b> ('+esc(BUNDESLAND_NAMES[site.bundesland]||'')+')' : ' &nbsp;·&nbsp; <span style="color:#cbd5e1">Land: nie wykryto</span>'}
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="site-form-card">
+        <h2>${formState.editingId ? '✏️ Edycja wpisu' : '➕ Nowy wpis'}</h2>
+        ${formState.editingId ? '<div class="edit-banner">Edytujesz istniejący wpis. Zmiany zapiszą się po kliknięciu „Zapisz zmiany". Aby dodać nowy — kliknij „Anuluj".</div>' : ''}
+
+        <div class="form">
+          <label>Data
+            <input type="date" id="f-date" value="${formState.date}" onchange="formState.date=this.value">
+          </label>
+          <label class="grow">Wykonane prace
+            <input type="text" id="f-works" value="${esc(formState.works)}"
+                   placeholder="np. Tynki gipsowe, kondygnacja 2"
+                   oninput="formState.works=this.value">
+          </label>
+        </div>
+
+        <div class="worker-section">
+          <div class="ws-title">Pracownicy <span id="worker-count">(${selectedWorkers.length})</span></div>
+          <div class="worker-input-row">
+            <select id="f-worker-select" onchange="addWorkerFromDropdown()">
+              ${renderWorkerOptions()}
+            </select>
+            <input type="text" id="f-worker-manual" placeholder="…lub wpisz nowe nazwisko"
+                   onkeydown="if(event.key==='Enter'){event.preventDefault();addWorkerManual();}">
+            <button class="btn" onclick="addWorkerManual()">+ Dodaj</button>
+          </div>
+          <div class="worker-box" id="worker-box"></div>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn primary" onclick="saveEntry('${state.key}')">
+            ${formState.editingId ? '💾 Zapisz zmiany' : '💾 Zapisz wpis'}
+          </button>
+          <button class="btn" onclick="clearForm()">Anuluj</button>
+          ${formState.editingId
+            ? `<button class="btn" style="background:#fee2e2;color:#991b1b" onclick="delEntry('${state.key}','${formState.editingId}')">🗑 Usuń wpis</button>`
+            : ''}
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Kalendarz wpisów <span class="cnt" style="font-weight:600">(najnowsze u góry)</span></h2>
+        ${renderCalendarCard(site)}
+      </div>
+    </div>`;
+
+  refreshWorkerBox();
+}
+
+/* ---- 6d. panel admina ---- */
+function renderAdmin(){
+  const activeCount = sites.filter(s => s.active).length;
+  const backLabel = !adminReturn ? '← Powrót do dashboardu'
+    : adminReturn.view === 'site'
+      ? '← Powrót do budowy ' + String(adminReturn.key || '').split('|')[0]
+      : adminReturn.view === 'chart'
+        ? '← Powrót do wykresu'
+        : '← Powrót do dashboardu';
+
+  const landOptions = (current) => {
+    let html = `<option value="" ${!current?'selected':''}>—</option>`;
+    Object.keys(BUNDESLAND_NAMES).forEach(code => {
+      html += `<option value="${code}" ${current===code?'selected':''}>${code}</option>`;
+    });
+    return html;
+  };
+
+  const rows = sites.map(s => {
+    const k = keyOf(s);
+    const le = lastEntry(s);
+    return `
+      <tr data-key="${k}">
+        <td>
+          <label class="switch" title="${s.active?'Ukryj w dashboardzie':'Pokaż w dashboardzie'}">
+            <input type="checkbox" ${s.active?'checked':''}
+                   onchange="toggleActive('${k}', this.checked)">
+            <span class="slider"></span>
+          </label>
+        </td>
+        <td>
+          <div class="color-cell">
+            <span class="color-dot" style="background:${s.color}"></span>
+            <input type="color" class="color-input" value="${s.color}"
+                   onchange="setColor('${k}', this.value)">
+          </div>
+        </td>
+        <td><span class="nr">${s.nr}</span></td>
+        <td><span class="code">${esc(s.code)}</span></td>
+        <td><div class="addr ${s.address?'':'none'}">${s.address ? esc(s.address) : '— brak adresu —'}</div></td>
+        <td>
+          <select class="land-select" onchange="setBundesland('${k}', this.value)">
+            ${landOptions(s.bundesland)}
+          </select>
+        </td>
+        <td>${s.entries.length}</td>
+        <td class="date">${le ? le.date : '—'}</td>
+        <td>${s.active
+              ? '<span class="badge ok">aktywna</span>'
+              : '<span class="badge hidden">ukryta</span>'}</td>
+      </tr>`;
+  }).join('');
+
+  mainEl.innerHTML = `
+    <div class="wrap">
+      <button class="back" onclick="closeAdmin()">${backLabel}</button>
+
+      <div class="card site-head">
+        <div>
+          <div class="big">⚙ Panel administracyjny</div>
+          <div style="margin-top:6px;font-size:13px;color:var(--muted)">
+            Widoczność, kolory, land, nowe budowy, import CSV
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Budowy &mdash; ${activeCount} aktywnych / ${sites.length} wszystkich</h2>
+        <table class="tbl">
+          <thead>
+            <tr>
+              <th style="width:60px">Widoczna</th>
+              <th style="width:90px">Kolor</th>
+              <th style="width:100px">Numer</th>
+              <th style="width:70px">Skrót</th>
+              <th>Adres</th>
+              <th style="width:90px">Land</th>
+              <th style="width:60px">Wpisy</th>
+              <th style="width:120px">Ostatni wpis</th>
+              <th style="width:100px">Status</th>
+            </tr>
+          </thead>
+          <tbody>${rows}</tbody>
+        </table>
+        <div class="note">
+          <b>Land (Bundesland):</b> BW – Badenia-Wirtembergia, BY – Bawaria, BE – Berlin, BB – Brandenburgia,
+          HB – Brema, HH – Hamburg, HE – Hesja, MV – Meklemburgia-Pomorze Przednie, NI – Dolna Saksonia,
+          NW – Nadrenia Północna-Westfalia, RP – Nadrenia-Palatynat, SL – Saara, SN – Saksonia,
+          ST – Saksonia-Anhalt, SH – Szlezwik-Holsztyn, TH – Turyngia.
+          Land jest wykrywany automatycznie na podstawie kodu pocztowego (PLZ) z adresu — można go zmienić ręcznie.
+          Przełącznik <b>ukrywa</b> budowę z dashboardu i dolnego menu — dane pozostają zachowane.
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Dodaj nową budowę</h2>
+        <div class="form">
+          <label>Numer
+            <input type="text" id="a-nr" placeholder="np. 260100" style="width:140px">
+          </label>
+          <label>Skrót
+            <input type="text" id="a-code" placeholder="np. ABC" maxlength="5"
+                   style="width:100px;text-transform:uppercase">
+          </label>
+          <label class="grow">Adres
+            <input type="text" id="a-address" placeholder="ulica, kod pocztowy, miasto">
+          </label>
+          <button class="btn primary" onclick="addSite()">+ Dodaj budowę</button>
+        </div>
+        <div class="note">Nowa budowa od razu staje się aktywna i dostaje kolejny kolor z palety. Land zostanie wykryty automatycznie z adresu.</div>
+      </div>
+
+      <div class="card">
+        <h2>Import z CSV / Excel</h2>
+        <div class="form">
+          <label class="grow">Plik CSV (Bautagesbericht albo zwykły CSV)
+            <input type="file" id="a-csv-file" accept=".csv,.txt" onchange="onCsvFile(event)">
+          </label>
+        </div>
+        <div class="help">
+          <b>Automatyczne rozpoznawanie</b> &mdash; importer sam wykrywa format Bautagesbericht
+          (nagłówki <code>data</code> + <code>po polsku</code> + <code>pracownicy</code>)
+          i dopasowuje numer budowy oraz skrót z pliku do właściwej budowy w systemie.
+          Daty w formatach <code>DD.MM.RRRR</code>, <code>RRRR-MM-DD</code>, <code>DD/MM/RRRR</code>,
+          <code>DD-MM-RRRR</code>. Duplikaty (ta sama data) są pomijane, dni bez pracy też.
+        </div>
+        <div id="csv-area"></div>
+      </div>
+    </div>`;
+}
+
+/* =========================================================
+   7. FORMULARZ – PRACOWNICY
+   ========================================================= */
+function renderWorkerOptions(){
+  const all = getWorkersByRecency();
+  const available = all.filter(n => !selectedWorkers.includes(n));
+  return '<option value="">— wybierz pracownika —</option>' +
+    available.map(n => '<option value="'+esc(n)+'">'+esc(n)+'</option>').join('');
+}
+
+function refreshWorkerBox(){
+  const box = document.getElementById('worker-box');
+  if(!box) return;
+  const countEl = document.getElementById('worker-count');
+  if(countEl) countEl.textContent = '(' + selectedWorkers.length + ')';
+
+  box.innerHTML = selectedWorkers.map((w, i) => `
+    <div class="wchip" draggable="true" data-idx="${i}"
+         ondragstart="onDragStart(event, ${i})"
+         ondragover="onDragOver(event, this)"
+         ondragleave="onDragLeave(event, this)"
+         ondrop="onDrop(event, ${i}, this)"
+         ondragend="onDragEnd(event)">
+      <span class="wchip-handle">≡</span>
+      <span class="wchip-name">${esc(w)}</span>
+      <button class="wchip-del" onclick="event.stopPropagation();removeWorker(${i})" title="Usuń">✕</button>
+    </div>
+  `).join('');
+
+  const sel = document.getElementById('f-worker-select');
+  if(sel) sel.innerHTML = renderWorkerOptions();
+}
+
+function addWorker(name){
+  name = String(name || '').replace(/\s+/g,' ').trim();
+  if(!name) return;
+  if(/^\d+$/.test(name)){
+    alert('To jest liczba, nie nazwisko. Wpisz nazwisko, np. "Kowalski J."');
+    return;
+  }
+  if(selectedWorkers.includes(name)){
+    alert('Ten pracownik już jest na liście.');
+    return;
+  }
+  selectedWorkers.push(name);
+  refreshWorkerBox();
+  const inp = document.getElementById('f-worker-manual');
+  if(inp) inp.value = '';
+}
+
+function removeWorker(idx){
+  if(idx < 0 || idx >= selectedWorkers.length) return;
+  selectedWorkers.splice(idx, 1);
+  refreshWorkerBox();
+}
+
+function addWorkerFromDropdown(){
+  const sel = document.getElementById('f-worker-select');
+  if(!sel) return;
+  const name = sel.value;
+  if(!name) return;
+  addWorker(name);
+}
+
+function addWorkerManual(){
+  const inp = document.getElementById('f-worker-manual');
+  if(!inp) return;
+  const v = inp.value;
+  if(v.trim()) addWorker(v);
+}
+
+/* ---- drag & drop ---- */
+let dragIdx = null;
+function onDragStart(e, idx){
+  dragIdx = idx;
+  e.dataTransfer.effectAllowed = 'move';
+  try{ e.dataTransfer.setData('text/plain', String(idx)); }catch(err){}
+  e.currentTarget.classList.add('dragging');
+}
+function onDragOver(e, el){
+  e.preventDefault();
+  e.dataTransfer.dropEffect = 'move';
+  if(el && !el.classList.contains('dragging')) el.classList.add('drag-over');
+}
+function onDragLeave(e, el){
+  if(el) el.classList.remove('drag-over');
+}
+function onDrop(e, idx, el){
+  e.preventDefault();
+  if(el) el.classList.remove('drag-over');
+  if(dragIdx === null || dragIdx === idx) return;
+  const [moved] = selectedWorkers.splice(dragIdx, 1);
+  selectedWorkers.splice(idx, 0, moved);
+  dragIdx = null;
+  refreshWorkerBox();
+}
+function onDragEnd(e){
+  e.currentTarget.classList.remove('dragging');
+  dragIdx = null;
+  document.querySelectorAll('.wchip.drag-over').forEach(el => el.classList.remove('drag-over'));
+}
+
+/* =========================================================
+   8. KALENDARZ
+   ========================================================= */
+function getCalendarRange(site){
+  const today = new Date(); today.setHours(0,0,0,0);
+
+  // Koniec bieżącego tygodnia ISO (niedziela)
+  const endOfThisWeek = new Date(today);
+  const dow = endOfThisWeek.getDay() || 7; // 1=pon .. 7=niedz
+  endOfThisWeek.setDate(endOfThisWeek.getDate() + (7 - dow));
+
+  // Dodaj jeszcze cały następny tydzień
+  const endNextWeek = new Date(endOfThisWeek);
+  endNextWeek.setDate(endNextWeek.getDate() + 7);
+
+  const endStr = dateToStr(endNextWeek);
+
+  let startStr;
+  if(site.entries.length){
+    startStr = site.entries.map(e => e.date).sort()[0];
+  } else {
+    startStr = todayStr();
+  }
+
+  if(startStr > endStr) startStr = endStr;
+  return { start: startStr, end: endStr };
+}
+
+function getDatesInRange(startStr, endStr){
+  const start = new Date(startStr + 'T00:00:00');
+  const end = new Date(endStr + 'T00:00:00');
+  const dates = [];
+  const d = new Date(start);
+  while(d <= end){
+    dates.push(dateToStr(d));
+    d.setDate(d.getDate() + 1);
+  }
+  return dates;
+}
+
+function entriesByDate(site){
+  const map = {};
+  site.entries.forEach(e => {
+    if(!map[e.date]) map[e.date] = [];
+    map[e.date].push(e);
+  });
+  return map;
+}
+
+function groupByWeek(dates){
+  const groups = [];
+  let cur = null;
+  dates.forEach(dateStr => {
+    const wk = isoWeek(dateStr);
+    const yr = isoWeekYear(dateStr);
+    if(!cur || cur.wk !== wk || cur.yr !== yr){
+      cur = { wk, yr, days: [] };
+      groups.push(cur);
+    }
+    cur.days.push(dateStr);
+  });
+  return groups;
+}
+
+function renderCalendarCard(site){
+  const range = getCalendarRange(site);
+  const dates = getDatesInRange(range.start, range.end);
+  const weeks = groupByWeek(dates);
+  const byDate = entriesByDate(site);
+
+  if(!weeks.length){
+    return '<div class="note">Brak dat do wyświetlenia.</div>';
+  }
+
+  // Odwrócenie: najnowsze tygodnie na górze
+  const blocks = weeks.slice().reverse().map(w => {
+    const daysHtml = w.days.map(d => renderDayRow(site, d, byDate[d] || [])).join('');
+    return `
+      <div class="week-block">
+        <div class="week-label">
+          <div class="kw">KW ${w.wk}</div>
+          <div class="kw-year">${w.yr}</div>
+        </div>
+        <div class="week-days">${daysHtml}</div>
+      </div>`;
+  }).join('');
+
+  return '<div class="cal">' + blocks + '</div>';
+}
+
+function renderDayRow(site, dateStr, entries){
+  const info = getDateInfo(dateStr, site.bundesland);
+  const classes = ['day-row'];
+  if(info.type === 'sunday') classes.push('sunday');
+  else if(info.type === 'holiday') classes.push('holiday');
+  if(!entries.length) classes.push('empty');
+  if(formState.date === dateStr) classes.push('selected');
+
+  // scal prace i pracowników z tego dnia
+  const worksList = entries.map(e => e.works).filter(Boolean);
+  const worksJoined = worksList.join('\n');
+  const workersAll = [...new Set(entries.flatMap(e => e.workerList || parseWorkers(e.workers)))];
+
+  const d = new Date(dateStr + 'T00:00:00');
+  const wd = WEEKDAYS_PL[d.getDay()];
+  const dateLabel = formatDateDDMMYYYY(dateStr);
+
+  const worksHtml = worksJoined
+    ? esc(worksJoined)
+    : '<span class="works-empty">—</span>';
+  const workersHtml = workersAll.length
+    ? esc(workersAll.join(', '))
+    : '';
+
+  // noty o świętach
+  const notesHtml = info.holidays.map(h => {
+    if(h.source === 'DE' && h.applicable){
+      return `<span class="holiday-note">DE: ${esc(h.name)} • ${esc(h.scope)}</span>`;
+    }
+    if(h.source === 'PL'){
+      return `<span class="holiday-note">PL: ${esc(h.name)}</span>`;
+    }
+    if(h.source === 'DE' && !h.applicable){
+      return `<span class="holiday-note holiday-info">też DE: ${esc(h.name)} (w ${esc(h.scope)})</span>`;
+    }
+    return '';
+  }).join('');
+
+  return `
+    <div class="${classes.join(' ')}"
+         style="--row-color:${site.color}"
+         onclick="selectDay('${keyOf(site)}','${dateStr}')">
+      <div class="day-date">
+        <span class="date-main">${dateLabel}<span class="wd">${wd}</span></span>
+        ${notesHtml}
+      </div>
+      <div class="day-works">${worksHtml}</div>
+      <div class="day-workers">${workersHtml}</div>
+    </div>`;
+}
+
+/* ---- klik w dzień ---- */
+function selectDay(key, dateStr){
+  const site = sites.find(s => keyOf(s) === key);
+  if(!site) return;
+
+  const entries = site.entries.filter(e => e.date === dateStr);
+
+  const currentEditDate = formState.editingId
+    ? (site.entries.find(e => e.id === formState.editingId) || {}).date
+    : null;
+  if(currentEditDate === dateStr) return;
+
+  const formHasData = (formState.works && formState.works.trim()) || selectedWorkers.length > 0;
+  if(formHasData){
+    if(!confirm('W formularzu są niezapisane dane. Porzucić je i wczytać inny dzień?')) return;
+  }
+
+  if(entries.length){
+    const e = entries[0];
+    formState = { date: e.date, works: e.works, editingId: e.id };
+    selectedWorkers = (e.workerList || parseWorkers(e.workers)).slice();
+  } else {
+    const earlier = site.entries
+      .filter(e => e.date < dateStr)
+      .sort((a,b) => b.date.localeCompare(a.date));
+    let workers = [];
+    if(earlier.length){
+      workers = (earlier[0].workerList || parseWorkers(earlier[0].workers)).slice();
+    }
+    formState = { date: dateStr, works: '', editingId: null };
+    selectedWorkers = workers;
+  }
+
+  render();
+
+  setTimeout(() => {
+    const el = document.getElementById('site-form-card');
+    if(el) el.scrollIntoView({ behavior:'smooth', block:'start' });
+  }, 40);
+}
+
+/* =========================================================
+   9. AKCJE NA WPISACH
+   ========================================================= */
+function saveEntry(key){
+  const site = sites.find(s => keyOf(s) === key);
+  if(!site) return;
+
+  const date    = formState.date;
+  const works   = (formState.works || '').trim();
+  if(!date || !works){ alert('Podaj datę i wykonane prace.'); return; }
+
+  const workerStr  = selectedWorkers.join(' ; ');
+  const workerList = selectedWorkers.slice();
+
+  if(formState.editingId){
+    const conflict = site.entries.find(e => e.id !== formState.editingId && e.date === date);
+    if(conflict){
+      if(!confirm('Na wybrany dzień już jest inny wpis. Zastąpić go?')) return;
+      site.entries = site.entries.filter(e => e.id !== conflict.id);
+    }
+    const idx = site.entries.findIndex(e => e.id === formState.editingId);
+    if(idx < 0){ alert('Nie znaleziono wpisu do edycji (mógł zostać usunięty).'); return; }
+    site.entries[idx] = {
+      ...site.entries[idx],
+      date, works, workers: workerStr, workerList
+    };
+  } else {
+    const existing = site.entries.find(e => e.date === date);
+    if(existing){
+      if(!confirm('Na ten dzień już jest wpis. Zastąpić go nowym?')) return;
+      site.entries = site.entries.filter(e => e.date !== date);
+    }
+    site.entries.push({
+      id: String(Date.now()) + Math.random().toString(36).slice(2,7),
+      date, works, workers: workerStr, workerList
+    });
+  }
+
+  save();
+
+  const st = mainEl.scrollTop;
+  formState = { date: todayStr(), works:'', editingId:null };
+  selectedWorkers = [];
+  render();
+  mainEl.scrollTop = st;
+}
+
+function delEntry(key, id){
+  const site = sites.find(s => keyOf(s) === key);
+  if(!site) return;
+  if(!confirm('Usunąć ten wpis?')) return;
+  site.entries = site.entries.filter(e => e.id !== id);
+  if(formState.editingId === id){
+    formState = { date: todayStr(), works:'', editingId:null };
+    selectedWorkers = [];
+  }
+  save();
+  render();
+}
+
+function clearForm(){
+  formState = { date: todayStr(), works:'', editingId:null };
+  selectedWorkers = [];
+  render();
+}
+
+/* =========================================================
+   10. ADMIN – akcje
+   ========================================================= */
+function toggleActive(key, active){
+  const site = sites.find(s => keyOf(s) === key);
+  if(!site) return;
+  site.active = active;
+  save();
+  if(state.view === 'site' && state.key === key && !active){
+    state.view = 'dashboard'; state.key = null;
+  }
+  render();
+}
+function setColor(key, color){
+  const site = sites.find(s => keyOf(s) === key);
+  if(!site) return;
+  site.color = color;
+  save();
+  const row = document.querySelector('tr[data-key="'+key+'"]');
+  if(row){
+    const dot = row.querySelector('.color-dot');
+    if(dot) dot.style.background = color;
+  }
+}
+function setBundesland(key, land){
+  const site = sites.find(s => keyOf(s) === key);
+  if(!site) return;
+  site.bundesland = land;
+  save();
+  if(state.view === 'site' && state.key === key){
+    render(); // odśwież kalendarz z nowym landem
+  }
+}
+function addSite(){
+  const nr      = document.getElementById('a-nr').value.trim();
+  const code    = document.getElementById('a-code').value.trim().toUpperCase();
+  const address = document.getElementById('a-address').value.trim();
+
+  if(!nr || !code){ alert('Podaj numer i skrót budowy.'); return; }
+  if(!/^\d+$/.test(nr)){ alert('Numer budowy powinien składać się z cyfr.'); return; }
+
+  const key = nr + '|' + code;
+  if(sites.some(s => keyOf(s) === key)){
+    alert('Budowa o tym numerze i skrócie już istnieje.');
+    return;
+  }
+
+  sites.push({
+    nr, code, address, active:true,
+    color: PALETTE[sites.length % PALETTE.length],
+    bundesland: detectBundesland(address) || '',
+    entries: []
+  });
+  save();
+  render();
+
+  document.getElementById('a-nr').value = '';
+  document.getElementById('a-code').value = '';
+  document.getElementById('a-address').value = '';
+}
+
+/* =========================================================
+   11. CSV – POMOCNICZE
+   ========================================================= */
+function detectDelimiter(text){
+  const sample = text.slice(0, 5000);
+  const counts = { ',':0, ';':0, '\t':0, '|':0 };
+  let inQ = false;
+  for(let i = 0; i < sample.length; i++){
+    const c = sample[i];
+    if(c === '"'){
+      if(inQ && sample[i+1] === '"'){ i++; continue; }
+      inQ = !inQ;
+    } else if(!inQ && counts[c] !== undefined){
+      counts[c]++;
+    }
+  }
+  let best = ';', max = 0;
+  for(const d in counts){ if(counts[d] > max){ max = counts[d]; best = d; } }
+  return best;
+}
+
+function parseCSV(text, delim){
+  text = text.replace(/\r\n?/g, '\n');
+  const rows = [];
+  let cur = [], field = '', inQ = false;
+  for(let i = 0; i < text.length; i++){
+    const c = text[i];
+    if(inQ){
+      if(c === '"'){
+        if(text[i+1] === '"'){ field += '"'; i++; }
+        else inQ = false;
+      } else field += c;
+    } else {
+      if(c === '"') inQ = true;
+      else if(c === delim){ cur.push(field); field=''; }
+      else if(c === '\n'){ cur.push(field); rows.push(cur); cur=[]; field=''; }
+      else field += c;
+    }
+  }
+  if(field || cur.length){ cur.push(field); rows.push(cur); }
+  return rows.filter(r => r.some(x => String(x).trim() !== ''));
+}
+
+function parseDate(str){
+  if(str == null) return null;
+  const s = String(str).trim();
+  if(!s) return null;
+  let m = s.match(/^(\d{4})[.\-\/](\d{1,2})[.\-\/](\d{1,2})/);
+  if(m) return `${m[1]}-${pad(m[2])}-${pad(m[3])}`;
+  m = s.match(/^(\d{1,2})[.\-\/](\d{1,2})[.\-\/](\d{2,4})/);
+  if(m){
+    let y = m[3]; if(y.length === 2) y = '20' + y;
+    return `${y}-${pad(m[2])}-${pad(m[1])}`;
+  }
+  return null;
+}
+
+function detectKwFormat(rows){
+  for(let i = 0; i < Math.min(5, rows.length); i++){
+    const row = rows[i] || [];
+    const hasData    = row.some(c => /^\s*data\s*$/i.test(String(c)));
+    const hasPolish  = row.some(c => /po\s*polsku/i.test(String(c)));
+    const hasWorkers = row.some(c => /pracownicy/i.test(String(c)));
+    if(hasData && hasPolish && hasWorkers) return true;
+  }
+  return false;
+}
+
+function extractSiteMeta(rows){
+  const meta = { code:null, number:null };
+  for(const row of rows.slice(0, 3)){
+    if(!row) continue;
+    const dataIdx = row.findIndex(c => String(c).trim().toLowerCase() === 'data');
+    if(dataIdx > 0 && dataIdx < row.length - 1){
+      const num  = String(row[dataIdx + 1] || '').trim();
+      const code = String(row[dataIdx - 1] || '').trim();
+      if(/^\d+$/.test(num))            meta.number = num;
+      if(/^[A-Z]{2,6}$/i.test(code))   meta.code = code.toUpperCase();
+      if(meta.number || meta.code) return meta;
+    }
+  }
+  return meta;
+}
+
+function isWorkRow(row){
+  if(!row || row.length < 6) return false;
+  const marker = String(row[2] || '').trim();
+  const cleaned = marker.replace(/[\s.;]/g, '');
+  if(cleaned === '') return false;
+  const dateStr = parseDate(row[3]);
+  if(!dateStr) return false;
+  const works   = String(row[5] || '').replace(/\s+/g,' ').trim();
+  const workers = String(row[6] || '').replace(/\s+/g,' ').trim();
+  return !!(works || workers);
+}
+
+/* =========================================================
+   12. CSV – IMPORT
+   ========================================================= */
+function onCsvFile(e){
+  const file = e.target.files[0];
+  if(!file) return;
+  const reader = new FileReader();
+  reader.onload = ev => prepCsv(ev.target.result, file.name);
+  reader.readAsText(file, 'utf-8');
+}
+
+function prepCsv(text, filename){
+  text = text.replace(/^\uFEFF/, '');
+  const delim = detectDelimiter(text);
+  const rows  = parseCSV(text, delim);
+  if(!rows.length){ alert('Nie udało się odczytać pliku.'); return; }
+
+  if(detectKwFormat(rows)){
+    const meta = extractSiteMeta(rows);
+
+    let matched = null;
+    if(meta.number && meta.code){
+      matched = sites.find(s =>
+        s.nr === meta.number &&
+        s.code.toUpperCase() === meta.code.toUpperCase()
+      );
+    }
+    if(!matched && meta.number){
+      matched = sites.find(s => s.nr === meta.number);
+    }
+    if(!matched && meta.code){
+      matched = sites.find(s => s.code.toUpperCase() === meta.code.toUpperCase());
+    }
+
+    const dataRows = rows.slice(1).filter(isWorkRow);
+
+    csvState = {
+      format: 'kw',
+      filename: filename || '(plik)',
+      headers: ['(KW / nagłówek)', '(opis DE)', 'Lp.', 'Data', 'Godz.', 'Prace (PL)', 'Pracownicy', 'Kod', '✓'],
+      dataRows,
+      delim,
+      auto: { date: 3, works: 5, workers: 6 },
+      targetSite: matched ? keyOf(matched) : (visibleSites()[0] ? keyOf(visibleSites()[0]) : ''),
+      detectedMeta: meta,
+      matchedSiteLabel: matched ? (matched.nr + ' — ' + matched.code) : null,
+      skipped: rows.length - 1 - dataRows.length
+    };
+    renderCsvMapping();
+    return;
+  }
+
+  const firstRow = rows[0].map(x => String(x).toLowerCase());
+  const looksLikeHeader = firstRow.some(c =>
+    /data|date|prace|pracownic|tyg|week|nazw|osob|ludzi|op/.test(c)
+  );
+  const headers = looksLikeHeader
+    ? rows[0].map(x => String(x).trim() || '—')
+    : rows[0].map((_, i) => 'Kolumna ' + (i+1));
+  const dataRows = looksLikeHeader ? rows.slice(1) : rows;
+
+  const auto = { date:-1, works:-1, workers:-1 };
+  headers.forEach((h, i) => {
+    const hh = String(h).toLowerCase();
+    if(auto.date    < 0 && /data|date|dzien|dzień/.test(hh)) auto.date = i;
+    if(auto.works   < 0 && /prac(e|y)|works|roboty|opis/.test(hh) && !/pracownic|pracownik/.test(hh)) auto.works = i;
+    if(auto.workers < 0 && /pracownic|pracownik|osob|ludzi|ekipa|workers/.test(hh)) auto.workers = i;
+  });
+  if(auto.works < 0 && auto.workers < 0 && dataRows[0] && dataRows[0].length >= 3){
+    auto.date = 0; auto.works = 1; auto.workers = 2;
+  }
+
+  const firstVisible = visibleSites()[0] || sites[0];
+  csvState = {
+    format: 'generic',
+    filename: filename || '(plik)',
+    headers, dataRows, delim, looksLikeHeader, auto,
+    targetSite: firstVisible ? keyOf(firstVisible) : '',
+    detectedMeta: null,
+    matchedSiteLabel: null,
+    skipped: 0
+  };
+  renderCsvMapping();
+}
+
+function renderCsvMapping(){
+  const el = document.getElementById('csv-area');
+  if(!el) return;
+  if(!csvState){ el.innerHTML = ''; return; }
+  const s = csvState;
+
+  const siteOptions = sites.map(x => {
+    const k = keyOf(x);
+    const isMatch = s.targetSite === k;
+    return `<option value="${k}" ${isMatch?'selected':''}>${x.nr} — ${x.code}${x.active?'':' (ukryta)'}${isMatch?' ✓ auto':''}</option>`;
+  }).join('');
+
+  const colOptions = (sel, allowNone) => {
+    let html = allowNone ? `<option value="-1" ${sel===-1?'selected':''}>— brak —</option>` : '';
+    html += s.headers.map((h, i) =>
+      `<option value="${i}" ${i===sel?'selected':''}>${i+1}. ${esc(h)}</option>`
+    ).join('');
+    return html;
+  };
+
+  const previewCols = s.format === 'kw' ? [2,3,4,5,6] : s.headers.map((_,i) => i);
+  const previewHeaders = s.format === 'kw'
+    ? ['Lp.','Data','Godz.','Prace','Pracownicy']
+    : s.headers;
+
+  const preview = s.dataRows.slice(0, 5).map(r => {
+    const cells = previewCols.map(i => {
+      let v = r[i] == null ? '' : String(r[i]);
+      if(i === s.auto.date){
+        const d = parseDate(v);
+        if(d) v = `<b>${d}</b> <span style="color:var(--muted)">(${esc(r[i])})</span>`;
+        else  v = `<span style="color:var(--bad)">${esc(v)} ?</span>`;
+      } else {
+        v = esc(v.replace(/\s+/g,' ').trim());
+        if(!v) v = '<span style="color:#cbd5e1">—</span>';
+      }
+      return '<td>'+v+'</td>';
+    }).join('');
+    return '<tr>'+cells+'</tr>';
+  }).join('');
+
+  const fmt = s.format === 'kw'
+    ? `<span class="badge ok">format Bautagesbericht</span>`
+    : `<span class="badge warn">format ogólny CSV</span>`;
+
+  const metaInfo = s.detectedMeta && (s.detectedMeta.number || s.detectedMeta.code)
+    ? `<span style="font-size:12px;color:var(--muted);margin-left:8px">wykryto: <b>${esc(s.detectedMeta.number||'?')}</b> / <b>${esc(s.detectedMeta.code||'?')}</b>${s.matchedSiteLabel ? ' → dopasowano: <b>'+esc(s.matchedSiteLabel)+'</b>' : ' → brak dopasowania, wybierz ręcznie'}</span>`
+    : '';
+
+  const skipInfo = (typeof s.skipped === 'number' && s.skipped > 0)
+    ? `<div class="note">Pominięto <b>${s.skipped}</b> wierszy (dni bez pracy / puste / nagłówki).</div>`
+    : '';
+
+  el.innerHTML = `
+    <div class="form" style="flex-wrap:wrap">
+      <label style="flex:0 0 100%;flex-direction:row;align-items:center;gap:10px;text-transform:none;font-size:13px">
+        ${fmt}${metaInfo}
+      </label>
+      <label style="flex:0 0 100%;flex-direction:row;text-transform:none;font-size:12px;color:var(--muted)">
+        Plik: <b style="color:var(--ink);margin-left:4px">${esc(s.filename)}</b>
+      </label>
+      <label>Budowa docelowa
+        <select id="csv-target">${siteOptions}</select>
+      </label>
+      <label>Kolumna z datą
+        <select id="csv-date" onchange="csvState.auto.date=+this.value;renderCsvMapping()">${colOptions(s.auto.date, false)}</select>
+      </label>
+      <label>Kolumna z pracami
+        <select id="csv-works" onchange="csvState.auto.works=+this.value;renderCsvMapping()">${colOptions(s.auto.works, true)}</select>
+      </label>
+      <label>Kolumna z pracownikami
+        <select id="csv-workers" onchange="csvState.auto.workers=+this.value;renderCsvMapping()">${colOptions(s.auto.workers, true)}</select>
+      </label>
+      <button class="btn primary" onclick="runCsvImport()">Importuj ${s.dataRows.length} wierszy</button>
+    </div>
+    ${skipInfo}
+    <div class="note">Podgląd pierwszych 5 wierszy roboczych. Data w kolumnie „Data” przetłumaczona na ISO (pogrubione).</div>
+    <table class="tbl tbl-preview">
+      <thead><tr>${previewHeaders.map(h => '<th>'+esc(h)+'</th>').join('')}</tr></thead>
+      <tbody>${preview}</tbody>
+    </table>
+  `;
+}
+
+function runCsvImport(){
+  if(!csvState){ alert('Najpierw wgraj plik.'); return; }
+  const targetKey  = document.getElementById('csv-target').value;
+  const colDate    = +document.getElementById('csv-date').value;
+  const colWorks   = +document.getElementById('csv-works').value;
+  const colWorkers = +document.getElementById('csv-workers').value;
+
+  const site = sites.find(x => keyOf(x) === targetKey);
+  if(!site){ alert('Wybierz budowę.'); return; }
+  if(colDate < 0){ alert('Wybierz kolumnę z datą.'); return; }
+
+  const byDate = {};
+  let invalid = 0;
+  for(const r of csvState.dataRows){
+    const d = parseDate(r[colDate]);
+    if(!d){ invalid++; continue; }
+    const works   = colWorks   >= 0 ? String(r[colWorks]   || '').replace(/\s+/g,' ').trim() : '';
+    const workers = colWorkers >= 0 ? String(r[colWorkers] || '').replace(/\s+/g,' ').trim() : '';
+    if(!works && !workers){ invalid++; continue; }
+    if(!byDate[d]) byDate[d] = { works:[], workers:[] };
+    if(works) byDate[d].works.push(works);
+    parseWorkers(workers).forEach(n => {
+      if(!byDate[d].workers.includes(n)) byDate[d].workers.push(n);
+    });
+  }
+
+  let added = 0, dup = 0;
+  for(const [d, agg] of Object.entries(byDate)){
+    const existing = site.entries.find(e => e.date === d);
+    if(existing){ dup++; continue; }
+    site.entries.push({
+      id: String(Date.now()) + Math.random().toString(36).slice(2,7) + '_' + added,
+      date: d,
+      works: agg.works.join('\n'),
+      workers: agg.workers.join(' ; '),
+      workerList: agg.workers
+    });
+    added++;
+  }
+
+  save();
+  alert(
+    `Zaimportowano: ${added}\n` +
+    `Pominięto (błędne/puste): ${invalid}\n` +
+    `Pominięto (duplikaty – dzień już był): ${dup}\n` +
+    `Razem wierszy pliku: ${csvState.dataRows.length}`
+  );
+  csvState = null;
+  render();
+}
+
+/* =========================================================
+   12b. MOTYW – jasny / ciemny
+   ========================================================= */
+const THEME_KEY = 'budowy_theme';
+function applyTheme(t){
+  document.documentElement.setAttribute('data-theme', t);
+  const btn = document.getElementById('theme-toggle');
+  if(btn){
+    const dark = t === 'dark';
+    btn.title = dark ? '☀ Tryb jasny' : '☾ Tryb ciemny';
+    btn.setAttribute('aria-label', btn.title);
+    btn.innerHTML = dark
+      ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>'
+      : '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>';
+  }
+  try{ localStorage.setItem(THEME_KEY, t); }catch(e){}
+}
+function toggleTheme(){
+  const cur = document.documentElement.getAttribute('data-theme') || 'light';
+  applyTheme(cur === 'dark' ? 'light' : 'dark');
+}
+applyTheme(document.documentElement.getAttribute('data-theme') || 'light');
+
+/* =========================================================
+   13. ZEGAR
+   ========================================================= */
+const clockEl = document.getElementById('clock');
+function tickClock(){
+  const now = new Date();
+  const time = now.toLocaleTimeString('pl-PL', {hour12:false});
+  const date = now.toLocaleDateString('pl-PL', {weekday:'short', day:'2-digit', month:'2-digit', year:'numeric'});
+  clockEl.innerHTML = '<div class="t">'+time+'</div><div class="d">'+date+'</div>';
+}
+tickClock();
+setInterval(tickClock, 1000);
+
+/* =========================================================
+   14. START
+   ========================================================= */
+render();
+</script>
+</body>
+</html>

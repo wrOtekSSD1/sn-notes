@@ -1,0 +1,98 @@
+================================================================================
+SN - NOTES | DOKUMENTACJA PROJEKTU I AKTUALNY STAN PRAC
+Ostatnia aktualizacja: 2026-11-30
+================================================================================
+
+1. CEL PROJEKTU
+---------------
+Aplikacja webowa + parser PDF dla codziennych raportów budowy (Bautagesbericht,
+ok. 20 budów). Docelowy przepływ:
+- Na telefonie w terenie użytkownik otwiera stronę WWW (DOCELOWO przez HTTPS po
+  wrzuceniu na GitHub + hosting), uzupełnia raport dnia i zapisuje go w bazie
+  Neon PostgreSQL.
+- Stare raporty PDF (generowane z systemu bauTB) są parsowane do JSON i wgrywane
+  do bazy danych z automatyczną walidacją sum kontrolnych (100% dokładności).
+- Docelowo dane z bazy będą pobierane do strony firmowej generującej gotowe PDF.
+
+
+2. ŚRODOWISKO I KOMENDY
+-----------------------
+- Folder projektu: C:\Users\Karol.Wrotniak\PROtek\antigravity\sn-notes
+- Środowisko: Node.js v26.13.0 (ESM, "type": "module"), brak Pythona na tym PC.
+- Uwaga dla Windows/firmowego laptopa: `npm` w PowerShell może się zawieszać —
+  należy używać `npm.cmd` (np. `npm.cmd install`).
+- Baza danych: Neon PostgreSQL (neon.com). Connection string znajduje się w
+  lokalnym pliku `.env` jako `DATABASE_URL=...` (NIE wrzucać `.env` na GitHub!).
+
+Najważniejsze komendy (uruchamiane z folderu projektu):
+- `node src/server.mjs`             -> uruchamia lokalny serwer WWW (http://localhost:3000)
+- `node src/parse-pdf.mjs`          -> parsuje wszystkie PDF-y z folderu `pdf/` do `output/parsed-reports.json`
+- `node src/import-to-neon.mjs`     -> wgrywa `output/parsed-reports.json` do bazy Neon (upsert bez duplikatów)
+- `node src/import-to-neon.mjs --reset` -> kasuje i tworzy tabele od zera, po czym importuje dane
+
+
+3. STRUKTURA PLIKÓW W PROJEKCIE
+-------------------------------
+- `package.json`           -> zależności (`pdfjs-dist`, `pg`) i skrypty (`start`, `parse`, `import-db`)
+- `.env` / `.env.example`  -> zmienna `DATABASE_URL` do Neon PostgreSQL
+- `sql/001_init.sql`       -> główny schemat 3 tabel w Neon (`sites`, `employees`, `reports`)
+- `sql/002_enhancements.sql` -> migracja dodająca kolumny (`bundesland`, `logo_data`, `manager_employee_id`, `phone`, `photo_data`)
+- `src/parse-pdf.mjs`      -> deterministyczny parser PDF (bauTB) z walidacją `Gesamtpersonal`, `Summe Stunden` i godzin każdego pracownika
+- `src/import-to-neon.mjs` -> importer JSON -> Neon PostgreSQL; generuje 4-znakowe ID pracowników
+- `src/server.mjs`         -> serwer HTTP (Node.js) serwujący `public/` oraz REST API (`/api/sites`, `/api/employees`, `/api/reports`)
+- `public/index.html`      -> interfejs WWW (4 zakładki: Dashboard, Raporty PDF, Budowy, Pracownicy)
+- `public/styles.css`      -> style (motyw jasny/ciemny, kalendarz, widok wydruku PDF `@media print`, responsywność)
+- `public/app.js`          -> logika frontendu (zegar, święta DE wg landu, wykres opóźnień, kalendarz, edytor PDF, dyktowanie)
+- `pdf/`                   -> przykładowe tygodniowe pliki PDF (obecnie 9 plików = 53 strony, 0 błędów)
+- `output/parsed-reports.json` -> wynik ostatniego parsowania PDF-ów
+- `prototyp/dashboard_budow_1.html` -> starszy prototyp użytkownika (inspiracja dla motywu i sortowania)
+
+
+4. AKTUALNY SCHEMAT BAZY DANYCH (NEON - 3 TABELE)
+-------------------------------------------------
+Stan po imporcie 9 przykładowych PDF-ów: 9 budów, 52 pracowników, 53 raporty.
+
+a) `sites` (budowy):
+   - `id` (SERIAL PK), `site_number` (TEXT UNIQUE), `name`, `client`, `address`
+   - `bundesland` (TEXT, domyślnie 'BY' — używane do świąt w Niemczech)
+   - `gps_lat`, `gps_lng`, `gps_pin_url`, `logo_data` (miniaturka Data URL), `manager_employee_id` (4-znakowe ID), `notes`
+
+b) `employees` (pracownicy):
+   - `id` (VARCHAR(4) PK) — 4-znakowy kod: [1. litera nazwiska][losowy znak][1. litera imienia][losowy znak], np. `W1K1`
+   - `first_name`, `last_name`, `full_name` (UNIQUE), `company`, `phone`, `photo_data` (Data URL)
+   - `site_numbers` (TEXT[]), `last_site_number` (TEXT), `permissions` (TEXT[]), `added_by`
+
+c) `reports` (raporty dzienne):
+   - `id` (SERIAL PK), `site_id` (FK -> sites.id), `site_number`, `report_number`, `report_date` (DATE)
+   - `workers_count` (INTEGER)
+   - `workers` (JSONB): tablica `[{ employee_id, start_time, end_time, break_minutes }]`
+   - `work_performed` (TEXT), `special_occurrences` (TEXT)
+   - Unikalność: `UNIQUE (site_number, report_number, report_date)`
+
+
+5. CO JUŻ DZIAŁA W APLIKACJI WWW (http://localhost:3000)
+--------------------------------------------------------
+- Dashboard: karty KPI + ranking/wykres opóźnień budów (dni robocze bez raportu z pominięciem niedziel i świąt w landzie).
+- Motyw jasny/ciemny (localStorage) + zegar i data na żywo na górnej belce.
+- Kolorowy kalendarz: zielony (gotowy raport), pomarańczowy (niekompletny), czerwony (brakujący dzień), szary (niedziela/święto wg landu).
+- Widok raportu w stylu PDF (`Bautagesbericht`) z wydrukiem (`Drukuj / PDF`) i przerwą w minutach (`60 min`, `0 min`).
+- Edytor raportu:
+  - Automatyczne podpowiadanie kolejnego `Bericht-Nr.` (`max + 1` dla danej budowy).
+  - Przycisk `Pobierz pracowników` — kopiuje ekipę i godziny z ostatniego dnia roboczego z pominięciem sobót (np. z piątku).
+  - Przycisk `+` pod tabelą — wyszukiwarka jednokrotnego wyboru (ostatni z budowy na górze; szuka po imieniu, nazwisku w obu kolejnościach, ID i firmie).
+  - Zmiana kolejności pracowników: przeciąganie `⋮⋮` oraz przyciski `▲`/`▼`.
+  - Klikalne 4-znakowe ID pracownika otwierające okno podsumowania i edycji.
+  - Darmowe dyktowanie głosowe `🎙️ Dyktuj` (Web Speech API, przełącznik PL/DE; wymaga HTTPS na telefonie).
+- Sortowanie tabel `Budowy` i `Pracownicy` po nagłówkach kolumn.
+
+
+6. PLANOWANE KOLEJNE KROKI
+--------------------------
+1. Dokończenie testów lokalnych (dodawanie/edycja raportów, budów, pracowników).
+2. Dodanie `.gitignore` (wykluczającego `node_modules/`, `.env`, ewentualnie `pdf/` i `output/`) i wrzucenie projektu na GitHub.
+3. Wdrożenie na hosting z HTTPS (np. Render / Railway), żeby aplikacja działała na telefonie z dyktowaniem głosowym.
+4. Wgranie pozostałych starych PDF-ów do bazy Neon na serwerze.
+5. Rozważenia na przyszłość:
+   - Pole `pdf_generated` (BOOLEAN) blokujące edycję `Bericht-Nr.` po wygenerowaniu PDF na stronie firmowej + przycisk przenumerowania niezatwierdzonych raportów wg daty.
+   - Obsługa zdjęć z budowy (np. Cloudflare R2 / S3 + linki w bazie) oraz tryb ciągły dyktowania (`continuous = true`).
+================================================================================

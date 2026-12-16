@@ -1,0 +1,16 @@
+{
+  "name": "sn-notes",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Parser raportów budowy (Bautagesbericht PDF) dla SN - notes",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "parse": "node src/parse-pdf.mjs",
+    "import-db": "node src/import-to-neon.mjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^5.0.0",
+    "pg": "^8.13.0"
+  }
+}

@@ -1,0 +1,4168 @@
+[
+  {
+    "sourceFile": "Bautagesbericht SN FMS - 26KW38.pdf",
+    "pageNumber": 1,
+    "projectName": "FMS - Franz Mader Straße Munchen",
+    "projectNumber": "230200",
+    "client": "Landeshauptstadt München Baureferat",
+    "address": "Franz Mader Straße, 80992 München",
+    "reportNumber": "505",
+    "reportPage": "1/1",
+    "date": "2026-09-14",
+    "dateRaw": "14.09.2026",
+    "dayOfWeek": "Montag",
+    "calendarWeek": 38,
+    "workers": [
+      {
+        "name": "Dytko Marcin",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lutecki Dariusz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Wrotniak Karol",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 3,
+    "expectedTotalHours": 30,
+    "workPerformed": [
+      "Montage der Paneele an der Fassade",
+      "Rest der Ausführungsarbeiten"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN FMS - 26KW38.pdf",
+    "pageNumber": 2,
+    "projectName": "FMS - Franz Mader Straße Munchen",
+    "projectNumber": "230200",
+    "client": "Landeshauptstadt München Baureferat",
+    "address": "Franz Mader Straße, 80992 München",
+    "reportNumber": "506",
+    "reportPage": "1/1",
+    "date": "2026-09-15",
+    "dateRaw": "15.09.2026",
+    "dayOfWeek": "Dienstag",
+    "calendarWeek": 38,
+    "workers": [
+      {
+        "name": "Dytko Marcin",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lutecki Dariusz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Wrotniak Karol",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 3,
+    "expectedTotalHours": 30,
+    "workPerformed": [
+      "Montage von Türgriffen und Halterungen",
+      "Restliche Abschlussarbeiten"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN FMS - 26KW38.pdf",
+    "pageNumber": 3,
+    "projectName": "FMS - Franz Mader Straße Munchen",
+    "projectNumber": "230200",
+    "client": "Landeshauptstadt München Baureferat",
+    "address": "Franz Mader Straße, 80992 München",
+    "reportNumber": "507",
+    "reportPage": "1/1",
+    "date": "2026-09-16",
+    "dateRaw": "16.09.2026",
+    "dayOfWeek": "Mittwoch",
+    "calendarWeek": 38,
+    "workers": [
+      {
+        "name": "Dytko Marcin",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lutecki Dariusz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Wrotniak Karol",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 3,
+    "expectedTotalHours": 30,
+    "workPerformed": [
+      "Montage von Abschlussleisten an den Türen",
+      "Einbau von Fenstern",
+      "Restliche Abschlussarbeiten"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN FMS - 26KW38.pdf",
+    "pageNumber": 4,
+    "projectName": "FMS - Franz Mader Straße Munchen",
+    "projectNumber": "230200",
+    "client": "Landeshauptstadt München Baureferat",
+    "address": "Franz Mader Straße, 80992 München",
+    "reportNumber": "508",
+    "reportPage": "1/1",
+    "date": "2026-09-17",
+    "dateRaw": "17.09.2026",
+    "dayOfWeek": "Donnerstag",
+    "calendarWeek": 38,
+    "workers": [
+      {
+        "name": "Dytko Marcin",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lutecki Dariusz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Wrotniak Karol",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 3,
+    "expectedTotalHours": 30,
+    "workPerformed": [
+      "Rest der Abschlussarbeiten"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN FMS - 26KW38.pdf",
+    "pageNumber": 5,
+    "projectName": "FMS - Franz Mader Straße Munchen",
+    "projectNumber": "230200",
+    "client": "Landeshauptstadt München Baureferat",
+    "address": "Franz Mader Straße, 80992 München",
+    "reportNumber": "509",
+    "reportPage": "1/1",
+    "date": "2026-09-18",
+    "dateRaw": "18.09.2026",
+    "dayOfWeek": "Freitag",
+    "calendarWeek": 38,
+    "workers": [
+      {
+        "name": "Dytko Marcin",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lutecki Dariusz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Wrotniak Karol",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 3,
+    "expectedTotalHours": 30,
+    "workPerformed": [
+      "Montage der Türgriffe im Keller",
+      "Rest der Ausbauarbeiten"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN FMS - 26KW38.pdf",
+    "pageNumber": 6,
+    "projectName": "FMS - Franz Mader Straße Munchen",
+    "projectNumber": "230200",
+    "client": "Landeshauptstadt München Baureferat",
+    "address": "Franz Mader Straße, 80992 München",
+    "reportNumber": "510",
+    "reportPage": "1/1",
+    "date": "2026-09-19",
+    "dateRaw": "19.09.2026",
+    "dayOfWeek": "Samstag",
+    "calendarWeek": 38,
+    "workers": [
+      {
+        "name": "Dytko Marcin",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Lutecki Dariusz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Wrotniak Karol",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      }
+    ],
+    "expectedPersonalCount": 3,
+    "expectedTotalHours": 18,
+    "workPerformed": [
+      "Reinigungsarbeiten auf der Baustelle",
+      "Absicherung der Fensteröffnung der Sporthalle",
+      "Restliche Ausbauarbeiten"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN Frau_DIESCH - 26KW26.pdf",
+    "pageNumber": 1,
+    "projectName": "Diesterwegschule Frankfurt",
+    "projectNumber": "250130",
+    "client": "Stadt Frankfurt am Main Amt für Bau und Immobilien",
+    "address": "Am Mühlgarten 5-7, 60431 Frankfurt am Main",
+    "reportNumber": "92",
+    "reportPage": "1/1",
+    "date": "2026-06-22",
+    "dateRaw": "22.06.2026",
+    "dayOfWeek": "Montag",
+    "calendarWeek": 26,
+    "workers": [
+      {
+        "name": "Rafal Domina",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "17:30",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 9.5
+      },
+      {
+        "name": "Kamil Piekarski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "17:30",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 9.5
+      },
+      {
+        "name": "Piotr Kapciak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "17:30",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 9.5
+      },
+      {
+        "name": "Pawel Tsekmeistruh",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "17:30",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 9.5
+      }
+    ],
+    "expectedPersonalCount": 4,
+    "expectedTotalHours": 38,
+    "workPerformed": [
+      "1. Leistenmontage Fassade A10 DG, A19 EG",
+      "2. Montage von Abdeckungen A19 EG",
+      "3. Montage von Fliegengittern A19 EG",
+      "4. Reinigungsarbeiten auf dem Dach"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN Frau_DIESCH - 26KW26.pdf",
+    "pageNumber": 2,
+    "projectName": "Diesterwegschule Frankfurt",
+    "projectNumber": "250130",
+    "client": "Stadt Frankfurt am Main Amt für Bau und Immobilien",
+    "address": "Am Mühlgarten 5-7, 60431 Frankfurt am Main",
+    "reportNumber": "93",
+    "reportPage": "1/1",
+    "date": "2026-06-23",
+    "dateRaw": "23.06.2026",
+    "dayOfWeek": "Dienstag",
+    "calendarWeek": 26,
+    "workers": [
+      {
+        "name": "Rafal Domina",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "17:30",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 9.5
+      },
+      {
+        "name": "Kamil Piekarski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "17:30",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 9.5
+      },
+      {
+        "name": "Piotr Kapciak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "17:30",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 9.5
+      },
+      {
+        "name": "Pawel Tsekmeistruh",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "17:30",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 9.5
+      }
+    ],
+    "expectedPersonalCount": 4,
+    "expectedTotalHours": 38,
+    "workPerformed": [
+      "1. Bekleidung der Fassade A10 DG",
+      "2. Montage der Flügel A12 A13 A14 1.OG",
+      "3. Transport UK",
+      "4. Demontage der Schutzfolie A12 A13 A14 1.OG"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN Frau_DIESCH - 26KW26.pdf",
+    "pageNumber": 3,
+    "projectName": "Diesterwegschule Frankfurt",
+    "projectNumber": "250130",
+    "client": "Stadt Frankfurt am Main Amt für Bau und Immobilien",
+    "address": "Am Mühlgarten 5-7, 60431 Frankfurt am Main",
+    "reportNumber": "94",
+    "reportPage": "1/1",
+    "date": "2026-06-24",
+    "dateRaw": "24.06.2026",
+    "dayOfWeek": "Mittwoch",
+    "calendarWeek": 26,
+    "workers": [
+      {
+        "name": "Rafal Domina",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "17:30",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 9.5
+      },
+      {
+        "name": "Kamil Piekarski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "17:30",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 9.5
+      },
+      {
+        "name": "Piotr Kapciak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "17:30",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 9.5
+      },
+      {
+        "name": "Pawel Tsekmeistruh",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "17:30",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 9.5
+      }
+    ],
+    "expectedPersonalCount": 4,
+    "expectedTotalHours": 38,
+    "workPerformed": [
+      "1. Verglasung Fassade A12 A13 A14 1.OG",
+      "2. Montage der Flügel A12 A13 1.OG"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN Frau_DIESCH - 26KW26.pdf",
+    "pageNumber": 4,
+    "projectName": "Diesterwegschule Frankfurt",
+    "projectNumber": "250130",
+    "client": "Stadt Frankfurt am Main Amt für Bau und Immobilien",
+    "address": "Am Mühlgarten 5-7, 60431 Frankfurt am Main",
+    "reportNumber": "95",
+    "reportPage": "1/1",
+    "date": "2026-06-25",
+    "dateRaw": "25.06.2026",
+    "dayOfWeek": "Donnerstag",
+    "calendarWeek": 26,
+    "workers": [
+      {
+        "name": "Rafal Domina",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "17:30",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 9.5
+      },
+      {
+        "name": "Kamil Piekarski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "17:30",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 9.5
+      },
+      {
+        "name": "Piotr Kapciak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "17:30",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 9.5
+      },
+      {
+        "name": "Pawel Tsekmeistruh",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "17:30",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 9.5
+      }
+    ],
+    "expectedPersonalCount": 4,
+    "expectedTotalHours": 38,
+    "workPerformed": [
+      "1. Verglasung Fassade A12 A13 A14 1.OG",
+      "2. Leistenmontage Fassade A13 A13 A14 1.OG"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN Frau_DIESCH - 26KW26.pdf",
+    "pageNumber": 5,
+    "projectName": "Diesterwegschule Frankfurt",
+    "projectNumber": "250130",
+    "client": "Stadt Frankfurt am Main Amt für Bau und Immobilien",
+    "address": "Am Mühlgarten 5-7, 60431 Frankfurt am Main",
+    "reportNumber": "96",
+    "reportPage": "1/1",
+    "date": "2026-06-26",
+    "dateRaw": "26.06.2026",
+    "dayOfWeek": "Freitag",
+    "calendarWeek": 26,
+    "workers": [
+      {
+        "name": "Rafal Domina",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "10:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 3
+      },
+      {
+        "name": "Kamil Piekarski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "10:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 3
+      },
+      {
+        "name": "Piotr Kapciak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "10:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 3
+      },
+      {
+        "name": "Pawel Tsekmeistruh",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "10:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 3
+      }
+    ],
+    "expectedPersonalCount": 4,
+    "expectedTotalHours": 12,
+    "workPerformed": [
+      "1. Leistenmontage Fassade A13 1.OG",
+      "2. Montage der Abdeckungen A12 A13 1.OG",
+      "3. Aufräumarbeiten"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN GER  - 26KW44.pdf",
+    "pageNumber": 1,
+    "projectName": "Germering Kirchenschule Haus für Kinder",
+    "projectNumber": "250120",
+    "client": "Große Kreisstadt Germering, Rathausplatz 1",
+    "address": "Kirchenstraße 1, 82110 Germering",
+    "reportNumber": "255",
+    "reportPage": "1/1",
+    "date": "2026-10-26",
+    "dateRaw": "26.10.2026",
+    "dayOfWeek": "Montag",
+    "calendarWeek": 44,
+    "workers": [
+      {
+        "name": "Dydek Zbignien",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lutecki Jan",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lutecki Mateusz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Dariusz Kazimierczak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Karol Korbas",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lukasz Pukacz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Grzegorz Skiermont",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lutecki Dariusz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 8,
+    "expectedTotalHours": 80,
+    "workPerformed": [
+      "Montage von Brandschutzblechen",
+      "Demontage von XPS",
+      "Montage der Fassadenunterkonstruktion",
+      "Montage von Fassadendielen",
+      "Kleben von Folien, Anschlussarbeiten"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN GER  - 26KW44.pdf",
+    "pageNumber": 2,
+    "projectName": "Germering Kirchenschule Haus für Kinder",
+    "projectNumber": "250120",
+    "client": "Große Kreisstadt Germering, Rathausplatz 1",
+    "address": "Kirchenstraße 1, 82110 Germering",
+    "reportNumber": "256",
+    "reportPage": "1/1",
+    "date": "2026-10-27",
+    "dateRaw": "27.10.2026",
+    "dayOfWeek": "Dienstag",
+    "calendarWeek": 44,
+    "workers": [
+      {
+        "name": "Dydek Zbignien",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lutecki Jan",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lutecki Mateusz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Dariusz Kazimierczak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Karol Korbas",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lukasz Pukacz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Grzegorz Skiermont",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lutecki Dariusz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 8,
+    "expectedTotalHours": 80,
+    "workPerformed": [
+      "Montage von Brandschutzblechen",
+      "Demontage von XPS",
+      "Montage der Fassadenunterkonstruktion",
+      "Montage der Fassadendielen"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN GER  - 26KW44.pdf",
+    "pageNumber": 3,
+    "projectName": "Germering Kirchenschule Haus für Kinder",
+    "projectNumber": "250120",
+    "client": "Große Kreisstadt Germering, Rathausplatz 1",
+    "address": "Kirchenstraße 1, 82110 Germering",
+    "reportNumber": "257",
+    "reportPage": "1/1",
+    "date": "2026-10-28",
+    "dateRaw": "28.10.2026",
+    "dayOfWeek": "Mittwoch",
+    "calendarWeek": 44,
+    "workers": [
+      {
+        "name": "Dydek Zbignien",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lutecki Jan",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lutecki Mateusz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Dariusz Kazimierczak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Karol Korbas",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lukasz Pukacz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Grzegorz Skiermont",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 7,
+    "expectedTotalHours": 70,
+    "workPerformed": [
+      "Montage von Brandschutzblechen",
+      "Montage von Fassadendielen"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN GER  - 26KW44.pdf",
+    "pageNumber": 4,
+    "projectName": "Germering Kirchenschule Haus für Kinder",
+    "projectNumber": "250120",
+    "client": "Große Kreisstadt Germering, Rathausplatz 1",
+    "address": "Kirchenstraße 1, 82110 Germering",
+    "reportNumber": "258",
+    "reportPage": "1/1",
+    "date": "2026-10-29",
+    "dateRaw": "29.10.2026",
+    "dayOfWeek": "Donnerstag",
+    "calendarWeek": 44,
+    "workers": [
+      {
+        "name": "Dydek Zbignien",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lutecki Jan",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lutecki Mateusz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Dariusz Kazimierczak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Karol Korbas",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lukasz Pukacz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Grzegorz Skiermont",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 7,
+    "expectedTotalHours": 70,
+    "workPerformed": [
+      "Montage von Brandschutzblechen",
+      "Dämmung",
+      "Montage der Fassadenmembran",
+      "Montage der Fassadendielen"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN GER  - 26KW44.pdf",
+    "pageNumber": 5,
+    "projectName": "Germering Kirchenschule Haus für Kinder",
+    "projectNumber": "250120",
+    "client": "Große Kreisstadt Germering, Rathausplatz 1",
+    "address": "Kirchenstraße 1, 82110 Germering",
+    "reportNumber": "259",
+    "reportPage": "1/1",
+    "date": "2026-10-30",
+    "dateRaw": "30.10.2026",
+    "dayOfWeek": "Freitag",
+    "calendarWeek": 44,
+    "workers": [
+      {
+        "name": "Lutecki Jan",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lutecki Mateusz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Dariusz Kazimierczak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Karol Korbas",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lukasz Pukacz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Grzegorz Skiermont",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 6,
+    "expectedTotalHours": 60,
+    "workPerformed": [
+      "Montage der Unterkonstruktion der Fassade",
+      "Montage der Fassadenbretter"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN GER  - 26KW44.pdf",
+    "pageNumber": 6,
+    "projectName": "Germering Kirchenschule Haus für Kinder",
+    "projectNumber": "250120",
+    "client": "Große Kreisstadt Germering, Rathausplatz 1",
+    "address": "Kirchenstraße 1, 82110 Germering",
+    "reportNumber": "260",
+    "reportPage": "1/1",
+    "date": "2026-10-31",
+    "dateRaw": "31.10.2026",
+    "dayOfWeek": "Samstag",
+    "calendarWeek": 44,
+    "workers": [
+      {
+        "name": "Lutecki Jan",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Lutecki Mateusz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Dariusz Kazimierczak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Karol Korbas",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Lukasz Pukacz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Grzegorz Skiermont",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      }
+    ],
+    "expectedPersonalCount": 6,
+    "expectedTotalHours": 36,
+    "workPerformed": [
+      "Kleben der Folie, Anschlussarbeiten",
+      "Montage der Fassadenverkleidungsplatte"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN GaPa_Grobenschule - 26KW37.pdf",
+    "pageNumber": 1,
+    "projectName": "GaPa - Schulr sm Gröben",
+    "projectNumber": "250260",
+    "client": "Markt Garmisch-Partenkirchen",
+    "address": "Maximilianstraße 31, 82467 Garmisch-Partenkirchen",
+    "reportNumber": "48",
+    "reportPage": "1/1",
+    "date": "2026-09-07",
+    "dateRaw": "07.09.2026",
+    "dayOfWeek": "Montag",
+    "calendarWeek": 37,
+    "workers": [
+      {
+        "name": "Kamil Kleczko",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Kacper Kwasniak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Marcin Kawa",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Michal Sujka",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Tomasz Kulik",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 5,
+    "expectedTotalHours": 50,
+    "workPerformed": [
+      "- Bekleben der Fenster mit Schutzfolie in den Positionen A22 und A23 im 1. OG.",
+      "- Montage der Fassadenanschlüsse in Position A32.",
+      "- Vorbereitung der Öffnung und des Montageplatzes für die Montage des Fensters in Position A26."
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN GaPa_Grobenschule - 26KW37.pdf",
+    "pageNumber": 2,
+    "projectName": "GaPa - Schulr sm Gröben",
+    "projectNumber": "250260",
+    "client": "Markt Garmisch-Partenkirchen",
+    "address": "Maximilianstraße 31, 82467 Garmisch-Partenkirchen",
+    "reportNumber": "49",
+    "reportPage": "1/1",
+    "date": "2026-09-08",
+    "dateRaw": "08.09.2026",
+    "dayOfWeek": "Dienstag",
+    "calendarWeek": 37,
+    "workers": [
+      {
+        "name": "Kamil Kleczko",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Kacper Kwasniak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Marcin Kawa",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Michal Sujka",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Tomasz Kulik",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 5,
+    "expectedTotalHours": 50,
+    "workPerformed": [
+      "- Montage der Fensterflügel in den Positionen A23 und A22 im 1. OG.",
+      "- Verglasung der Fenster in den Positionen A22 und A23 im 1. OG.",
+      "- Beklebung des Fensters mit Schutzfolie in Position A10 im 1. OG.",
+      "- Montage des Fensters in Position A10 im 1. OG."
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN GaPa_Grobenschule - 26KW37.pdf",
+    "pageNumber": 3,
+    "projectName": "GaPa - Schulr sm Gröben",
+    "projectNumber": "250260",
+    "client": "Markt Garmisch-Partenkirchen",
+    "address": "Maximilianstraße 31, 82467 Garmisch-Partenkirchen",
+    "reportNumber": "50",
+    "reportPage": "1/1",
+    "date": "2026-09-09",
+    "dateRaw": "09.09.2026",
+    "dayOfWeek": "Mittwoch",
+    "calendarWeek": 37,
+    "workers": [
+      {
+        "name": "Kamil Kleczko",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Kacper Kwasniak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Marcin Kawa",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Michal Sujka",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Tomasz Kulik",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 5,
+    "expectedTotalHours": 50,
+    "workPerformed": [
+      "- Transport der Fensterflügel ins Gebäudeinnere auf EG-Ebene.",
+      "- Transport der Fenster ins Gebäudeinnere auf den Ebenen EG und 1.OG.",
+      "- Transport der UK-Elemente ins Gebäudeinnere.",
+      "- Montage der UK-Elemente."
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN GaPa_Grobenschule - 26KW37.pdf",
+    "pageNumber": 4,
+    "projectName": "GaPa - Schulr sm Gröben",
+    "projectNumber": "250260",
+    "client": "Markt Garmisch-Partenkirchen",
+    "address": "Maximilianstraße 31, 82467 Garmisch-Partenkirchen",
+    "reportNumber": "51",
+    "reportPage": "1/1",
+    "date": "2026-09-10",
+    "dateRaw": "10.09.2026",
+    "dayOfWeek": "Donnerstag",
+    "calendarWeek": 37,
+    "workers": [
+      {
+        "name": "Kamil Kleczko",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Kacper Kwasniak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Marcin Kawa",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Michal Sujka",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Tomasz Kulik",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 5,
+    "expectedTotalHours": 50,
+    "workPerformed": [
+      "- Einrichten und Positionieren der UK-Elemente.",
+      "- Montage der UK-Elemente."
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN GaPa_Grobenschule - 26KW37.pdf",
+    "pageNumber": 5,
+    "projectName": "GaPa - Schulr sm Gröben",
+    "projectNumber": "250260",
+    "client": "Markt Garmisch-Partenkirchen",
+    "address": "Maximilianstraße 31, 82467 Garmisch-Partenkirchen",
+    "reportNumber": "52",
+    "reportPage": "1/1",
+    "date": "2026-09-11",
+    "dateRaw": "11.09.2026",
+    "dayOfWeek": "Freitag",
+    "calendarWeek": 37,
+    "workers": [
+      {
+        "name": "Kamil Kleczko",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Kacper Kwasniak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Marcin Kawa",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Michal Sujka",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Tomasz Kulik",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 5,
+    "expectedTotalHours": 50,
+    "workPerformed": [
+      "- Montage der UK-Elemente.",
+      "- Verbindung der Fensterelemente in Position A12.",
+      "- Montage der Halterungen in Position A12.",
+      "- Transport der Verglasungen ins 1. OG.",
+      "- Montage der Fassadenanschlüsse in Position A32."
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN GaPa_Grobenschule - 26KW37.pdf",
+    "pageNumber": 6,
+    "projectName": "GaPa - Schulr sm Gröben",
+    "projectNumber": "250260",
+    "client": "Markt Garmisch-Partenkirchen",
+    "address": "Maximilianstraße 31, 82467 Garmisch-Partenkirchen",
+    "reportNumber": "53",
+    "reportPage": "1/1",
+    "date": "2026-09-12",
+    "dateRaw": "12.09.2026",
+    "dayOfWeek": "Samstag",
+    "calendarWeek": 37,
+    "workers": [
+      {
+        "name": "Kamil Kleczko",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Kacper Kwasniak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Marcin Kawa",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Michal Sujka",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Tomasz Kulik",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      }
+    ],
+    "expectedPersonalCount": 5,
+    "expectedTotalHours": 30,
+    "workPerformed": [
+      "- Montage der Fassadenanschlüsse.",
+      "- Verklebung der Dichtungsfolie sowie Ausführung der Anschlussarbeiten.",
+      "- Transport der Fassadenelemente zu den Positionen A35 und A36 im 1. OG."
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN LER - 26KW44.pdf",
+    "pageNumber": 1,
+    "projectName": "Lerchenauerstraße München",
+    "projectNumber": "250110",
+    "client": "LHM, Baureferat Verwaltung und Recht",
+    "address": "Lerchenauer Straße 279, 80955 München",
+    "reportNumber": "153",
+    "reportPage": "1/1",
+    "date": "2026-10-26",
+    "dateRaw": "26.10.2026",
+    "dayOfWeek": "Montag",
+    "calendarWeek": 44,
+    "workers": [
+      {
+        "name": "Olejarski Krzysztof",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Pawel Chabierski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Pawel Zawislak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Piotr Kapciak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Adam Bogosz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Edward Linik",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Piotr Dziwisz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Dawid Broda",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 8,
+    "expectedTotalHours": 80,
+    "workPerformed": [
+      "- Montage der Fenster A20",
+      "- Montage der unteren Bleche, Dämmung A19",
+      "- Montage der unteren Bleche A23 A24"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN LER - 26KW44.pdf",
+    "pageNumber": 2,
+    "projectName": "Lerchenauerstraße München",
+    "projectNumber": "250110",
+    "client": "LHM, Baureferat Verwaltung und Recht",
+    "address": "Lerchenauer Straße 279, 80955 München",
+    "reportNumber": "154",
+    "reportPage": "1/1",
+    "date": "2026-10-27",
+    "dateRaw": "27.10.2026",
+    "dayOfWeek": "Dienstag",
+    "calendarWeek": 44,
+    "workers": [
+      {
+        "name": "Olejarski Krzysztof",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Pawel Chabierski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Pawel Zawislak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Piotr Kapciak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Adam Bogosz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Edward Linik",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Piotr Dziwisz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Dawid Broda",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 8,
+    "expectedTotalHours": 80,
+    "workPerformed": [
+      "- Montage der unteren Bleche Fassade A24, A25",
+      "- Dämmung A24 A25",
+      "- Montage der unteren Bleche, Dämmung A20"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN LER - 26KW44.pdf",
+    "pageNumber": 3,
+    "projectName": "Lerchenauerstraße München",
+    "projectNumber": "250110",
+    "client": "LHM, Baureferat Verwaltung und Recht",
+    "address": "Lerchenauer Straße 279, 80955 München",
+    "reportNumber": "155",
+    "reportPage": "1/1",
+    "date": "2026-10-28",
+    "dateRaw": "28.10.2026",
+    "dayOfWeek": "Mittwoch",
+    "calendarWeek": 44,
+    "workers": [
+      {
+        "name": "Olejarski Krzysztof",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Pawel Chabierski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Pawel Zawislak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Piotr Kapciak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Adam Bogosz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Edward Linik",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Piotr Dziwisz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Dawid Broda",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 8,
+    "expectedTotalHours": 80,
+    "workPerformed": [
+      "- Montage der unteren Bleche A21",
+      "- Verklebung der Folie, Anschlussarbeiten",
+      "- Verglasung A34",
+      "- Anbringung von Styrodur A27 A28"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN LER - 26KW44.pdf",
+    "pageNumber": 4,
+    "projectName": "Lerchenauerstraße München",
+    "projectNumber": "250110",
+    "client": "LHM, Baureferat Verwaltung und Recht",
+    "address": "Lerchenauer Straße 279, 80955 München",
+    "reportNumber": "156",
+    "reportPage": "1/1",
+    "date": "2026-10-29",
+    "dateRaw": "29.10.2026",
+    "dayOfWeek": "Donnerstag",
+    "calendarWeek": 44,
+    "workers": [
+      {
+        "name": "Olejarski Krzysztof",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Pawel Chabierski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Pawel Zawislak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Piotr Kapciak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Adam Bogosz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Edward Linik",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Piotr Dziwisz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Dawid Broda",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 8,
+    "expectedTotalHours": 80,
+    "workPerformed": [
+      "- Transport der Scheiben und Verglasung A27",
+      "- Montage der unteren Bleche, Dämmung A21"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN LER - 26KW44.pdf",
+    "pageNumber": 5,
+    "projectName": "Lerchenauerstraße München",
+    "projectNumber": "250110",
+    "client": "LHM, Baureferat Verwaltung und Recht",
+    "address": "Lerchenauer Straße 279, 80955 München",
+    "reportNumber": "157",
+    "reportPage": "1/1",
+    "date": "2026-10-30",
+    "dateRaw": "30.10.2026",
+    "dayOfWeek": "Freitag",
+    "calendarWeek": 44,
+    "workers": [
+      {
+        "name": "Olejarski Krzysztof",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Pawel Chabierski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Pawel Zawislak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Piotr Kapciak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Adam Bogosz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Edward Linik",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Piotr Dziwisz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Dawid Broda",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 8,
+    "expectedTotalHours": 80,
+    "workPerformed": [
+      "- Transport und Montage der Fenster A41",
+      "- Montage der Fassadenpaneele A41",
+      "- Installation der Kabel von den Fenstern A41"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN LER - 26KW44.pdf",
+    "pageNumber": 6,
+    "projectName": "Lerchenauerstraße München",
+    "projectNumber": "250110",
+    "client": "LHM, Baureferat Verwaltung und Recht",
+    "address": "Lerchenauer Straße 279, 80955 München",
+    "reportNumber": "158",
+    "reportPage": "1/1",
+    "date": "2026-10-31",
+    "dateRaw": "31.10.2026",
+    "dayOfWeek": "Samstag",
+    "calendarWeek": 44,
+    "workers": [
+      {
+        "name": "Olejarski Krzysztof",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Pawel Chabierski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Pawel Zawislak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Piotr Kapciak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Adam Bogosz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Edward Linik",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Piotr Dziwisz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Dawid Broda",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Smelko Milan",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Piegdon Marek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      }
+    ],
+    "expectedPersonalCount": 10,
+    "expectedTotalHours": 60,
+    "workPerformed": [
+      "- Verglasung A27"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN LIM - 26KW42.pdf",
+    "pageNumber": 1,
+    "projectName": "Limesstraße Grundschule - München",
+    "projectNumber": "240040",
+    "client": "Landeshauptstadt München",
+    "address": "Limesstraße 38, 81243 München",
+    "reportNumber": "224",
+    "reportPage": "1/1",
+    "date": "2026-10-12",
+    "dateRaw": "12.10.2026",
+    "dayOfWeek": "Montag",
+    "calendarWeek": 42,
+    "workers": [
+      {
+        "name": "Blaz Krzysztof",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Aleks Brozyna",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Jakub Fibich",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Przemyslaw Buczkowski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 4,
+    "expectedTotalHours": 40,
+    "workPerformed": [
+      "Transport und Montage von hölzernen Leisten der Fassade",
+      "Montage der Fassadendielen A22 2.OG",
+      "Montage der Halterungen für Träger der Unterkonstruktion der Fassade A21 A20 1.OG"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN LIM - 26KW42.pdf",
+    "pageNumber": 2,
+    "projectName": "Limesstraße Grundschule - München",
+    "projectNumber": "240040",
+    "client": "Landeshauptstadt München",
+    "address": "Limesstraße 38, 81243 München",
+    "reportNumber": "225",
+    "reportPage": "1/1",
+    "date": "2026-10-13",
+    "dateRaw": "13.10.2026",
+    "dayOfWeek": "Dienstag",
+    "calendarWeek": 42,
+    "workers": [
+      {
+        "name": "Blaz Krzysztof",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Aleks Brozyna",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Jakub Fibich",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Przemyslaw Buczkowski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 4,
+    "expectedTotalHours": 40,
+    "workPerformed": [
+      "Transport und Montage von Holzleisten der Fassade",
+      "Montage der Fassadendielen A22 2.OG",
+      "Aufbringen der Abdichtung A22",
+      "Montage von Fliegengittern A19"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN LIM - 26KW42.pdf",
+    "pageNumber": 3,
+    "projectName": "Limesstraße Grundschule - München",
+    "projectNumber": "240040",
+    "client": "Landeshauptstadt München",
+    "address": "Limesstraße 38, 81243 München",
+    "reportNumber": "226",
+    "reportPage": "1/1",
+    "date": "2026-10-14",
+    "dateRaw": "14.10.2026",
+    "dayOfWeek": "Mittwoch",
+    "calendarWeek": 42,
+    "workers": [
+      {
+        "name": "Blaz Krzysztof",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Aleks Brozyna",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Jakub Fibich",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Przemyslaw Buczkowski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 4,
+    "expectedTotalHours": 40,
+    "workPerformed": [
+      "Kleben der Folie, Anschlussarbeiten A22",
+      "Montage der Fassadendielen"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN LIM - 26KW42.pdf",
+    "pageNumber": 4,
+    "projectName": "Limesstraße Grundschule - München",
+    "projectNumber": "240040",
+    "client": "Landeshauptstadt München",
+    "address": "Limesstraße 38, 81243 München",
+    "reportNumber": "227",
+    "reportPage": "1/1",
+    "date": "2026-10-15",
+    "dateRaw": "15.10.2026",
+    "dayOfWeek": "Donnerstag",
+    "calendarWeek": 42,
+    "workers": [
+      {
+        "name": "Blaz Krzysztof",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Aleks Brozyna",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Jakub Fibich",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Przemyslaw Buczkowski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 4,
+    "expectedTotalHours": 40,
+    "workPerformed": [
+      "Verschluss der Fensteröffnungen mit Folie",
+      "Montage der Träger unter der Fassadenkonstruktion",
+      "Dämmung",
+      "Montage der Halterungen zur Befestigung des Gerüsts"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN LIM - 26KW42.pdf",
+    "pageNumber": 5,
+    "projectName": "Limesstraße Grundschule - München",
+    "projectNumber": "240040",
+    "client": "Landeshauptstadt München",
+    "address": "Limesstraße 38, 81243 München",
+    "reportNumber": "228",
+    "reportPage": "1/1",
+    "date": "2026-10-16",
+    "dateRaw": "16.10.2026",
+    "dayOfWeek": "Freitag",
+    "calendarWeek": 42,
+    "workers": [
+      {
+        "name": "Blaz Krzysztof",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Aleks Brozyna",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Jakub Fibich",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Przemyslaw Buczkowski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 4,
+    "expectedTotalHours": 40,
+    "workPerformed": [
+      "Montage der Unterkonstruktionsbalken der Fassade",
+      "Dämmung",
+      "Montage der Fassadenbahn und der Holzleisten",
+      "Kleben der Folie, Anschlussarbeiten A22"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN LIM - 26KW42.pdf",
+    "pageNumber": 6,
+    "projectName": "Limesstraße Grundschule - München",
+    "projectNumber": "240040",
+    "client": "Landeshauptstadt München",
+    "address": "Limesstraße 38, 81243 München",
+    "reportNumber": "229",
+    "reportPage": "1/1",
+    "date": "2026-10-17",
+    "dateRaw": "17.10.2026",
+    "dayOfWeek": "Samstag",
+    "calendarWeek": 42,
+    "workers": [
+      {
+        "name": "Blaz Krzysztof",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Aleks Brozyna",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Jakub Fibich",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Przemyslaw Buczkowski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      }
+    ],
+    "expectedPersonalCount": 4,
+    "expectedTotalHours": 24,
+    "workPerformed": [
+      "Aufräumarbeiten, Materialtransport"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN MNH_UNI_IT - 26KW43.pdf",
+    "pageNumber": 1,
+    "projectName": "Universität IT Mannheim",
+    "projectNumber": "250080",
+    "client": "Vermögen und Bau Baden-Wüetenberg",
+    "address": "Bismarckstraße zwischen Stadtquadrat A5 und A6, 68159 Mannheim",
+    "reportNumber": "187",
+    "reportPage": "1/1",
+    "date": "2026-10-19",
+    "dateRaw": "19.10.2026",
+    "dayOfWeek": "Montag",
+    "calendarWeek": 43,
+    "workers": [
+      {
+        "name": "Michal Aniol",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Jacek Janek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Macin Urbaniak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Ryszard Adamiec",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Damian Kolek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 5,
+    "expectedTotalHours": 50,
+    "workPerformed": [
+      "- Montage der Laibungen",
+      "- Montage der Druckleisten"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN MNH_UNI_IT - 26KW43.pdf",
+    "pageNumber": 2,
+    "projectName": "Universität IT Mannheim",
+    "projectNumber": "250080",
+    "client": "Vermögen und Bau Baden-Wüetenberg",
+    "address": "Bismarckstraße zwischen Stadtquadrat A5 und A6, 68159 Mannheim",
+    "reportNumber": "188",
+    "reportPage": "1/1",
+    "date": "2026-10-20",
+    "dateRaw": "20.10.2026",
+    "dayOfWeek": "Dienstag",
+    "calendarWeek": 43,
+    "workers": [
+      {
+        "name": "Michal Aniol",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Jacek Janek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Macin Urbaniak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Ryszard Adamiec",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Damian Kolek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lukasz Lukasiewicz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Borys Zadara",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 7,
+    "expectedTotalHours": 70,
+    "workPerformed": [
+      "- Montage der Laibungen",
+      "- Montage der Druckleisten - Windfang"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN MNH_UNI_IT - 26KW43.pdf",
+    "pageNumber": 3,
+    "projectName": "Universität IT Mannheim",
+    "projectNumber": "250080",
+    "client": "Vermögen und Bau Baden-Wüetenberg",
+    "address": "Bismarckstraße zwischen Stadtquadrat A5 und A6, 68159 Mannheim",
+    "reportNumber": "189",
+    "reportPage": "1/1",
+    "date": "2026-10-21",
+    "dateRaw": "21.10.2026",
+    "dayOfWeek": "Mittwoch",
+    "calendarWeek": 43,
+    "workers": [
+      {
+        "name": "Michal Aniol",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Jacek Janek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Macin Urbaniak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Ryszard Adamiec",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Damian Kolek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lukasz Lukasiewicz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Borys Zadara",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 7,
+    "expectedTotalHours": 70,
+    "workPerformed": [
+      "- Montage der Laibungen",
+      "- Montage der Hof-Druckleisten",
+      "- Kabelinstallation",
+      "- Montage der Bleche EG"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN MNH_UNI_IT - 26KW43.pdf",
+    "pageNumber": 4,
+    "projectName": "Universität IT Mannheim",
+    "projectNumber": "250080",
+    "client": "Vermögen und Bau Baden-Wüetenberg",
+    "address": "Bismarckstraße zwischen Stadtquadrat A5 und A6, 68159 Mannheim",
+    "reportNumber": "190",
+    "reportPage": "1/1",
+    "date": "2026-10-22",
+    "dateRaw": "22.10.2026",
+    "dayOfWeek": "Donnerstag",
+    "calendarWeek": 43,
+    "workers": [
+      {
+        "name": "Michal Aniol",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Jacek Janek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Macin Urbaniak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Ryszard Adamiec",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Damian Kolek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lukasz Lukasiewicz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Borys Zadara",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 7,
+    "expectedTotalHours": 70,
+    "workPerformed": [
+      "- Montage der Laibungen",
+      "- Einsetzen der Fenster",
+      "- Installation der Kabel"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN MNH_UNI_IT - 26KW43.pdf",
+    "pageNumber": 5,
+    "projectName": "Universität IT Mannheim",
+    "projectNumber": "250080",
+    "client": "Vermögen und Bau Baden-Wüetenberg",
+    "address": "Bismarckstraße zwischen Stadtquadrat A5 und A6, 68159 Mannheim",
+    "reportNumber": "191",
+    "reportPage": "1/1",
+    "date": "2026-10-23",
+    "dateRaw": "23.10.2026",
+    "dayOfWeek": "Freitag",
+    "calendarWeek": 43,
+    "workers": [
+      {
+        "name": "Michal Aniol",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Jacek Janek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Macin Urbaniak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Ryszard Adamiec",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Damian Kolek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Lukasz Lukasiewicz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Borys Zadara",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 7,
+    "expectedTotalHours": 70,
+    "workPerformed": [
+      "- Montage der Laibungen"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN MNH_UNI_IT - 26KW43.pdf",
+    "pageNumber": 6,
+    "projectName": "Universität IT Mannheim",
+    "projectNumber": "250080",
+    "client": "Vermögen und Bau Baden-Wüetenberg",
+    "address": "Bismarckstraße zwischen Stadtquadrat A5 und A6, 68159 Mannheim",
+    "reportNumber": "192",
+    "reportPage": "1/1",
+    "date": "2026-10-24",
+    "dateRaw": "24.10.2026",
+    "dayOfWeek": "Samstag",
+    "calendarWeek": 43,
+    "workers": [
+      {
+        "name": "Michal Aniol",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Jacek Janek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Macin Urbaniak",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Ryszard Adamiec",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Damian Kolek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Lukasz Lukasiewicz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Borys Zadara",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      }
+    ],
+    "expectedPersonalCount": 7,
+    "expectedTotalHours": 42,
+    "workPerformed": [
+      "- Montage der Laibungen"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN TRR - 26KW37.pdf",
+    "pageNumber": 1,
+    "projectName": "Trier Feuerwache",
+    "projectNumber": "250140",
+    "client": "Stadt Trier",
+    "address": "Südallee / Kaiserstraße, 54290 Trier",
+    "reportNumber": "88",
+    "reportPage": "1/1",
+    "date": "2026-09-07",
+    "dateRaw": "07.09.2026",
+    "dayOfWeek": "Montag",
+    "calendarWeek": 37,
+    "workers": [
+      {
+        "name": "Mariusz Kaczmarek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Ahmed Rahim",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Dominik Saczek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Piotr Szpeflik",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 4,
+    "expectedTotalHours": 40,
+    "workPerformed": [
+      "Montage der unteren Bleche NORD",
+      "Verbindung der Bleche",
+      "Montage der Bleche WEST"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN TRR - 26KW37.pdf",
+    "pageNumber": 2,
+    "projectName": "Trier Feuerwache",
+    "projectNumber": "250140",
+    "client": "Stadt Trier",
+    "address": "Südallee / Kaiserstraße, 54290 Trier",
+    "reportNumber": "89",
+    "reportPage": "1/1",
+    "date": "2026-09-08",
+    "dateRaw": "08.09.2026",
+    "dayOfWeek": "Dienstag",
+    "calendarWeek": 37,
+    "workers": [
+      {
+        "name": "Mariusz Kaczmarek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Ahmed Rahim",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Dominik Saczek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Piotr Szpeflik",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 4,
+    "expectedTotalHours": 40,
+    "workPerformed": [
+      "Montage Bleche Ansicht Ost",
+      "Verglasung Fassade Ansicht West E-F G11",
+      "Montage Bleche Ansicht Nord 17-18",
+      "Ausführungsarbeiten Ansicht Ost-West C-D, D-E, E-F"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN TRR - 26KW37.pdf",
+    "pageNumber": 3,
+    "projectName": "Trier Feuerwache",
+    "projectNumber": "250140",
+    "client": "Stadt Trier",
+    "address": "Südallee / Kaiserstraße, 54290 Trier",
+    "reportNumber": "90",
+    "reportPage": "1/1",
+    "date": "2026-09-09",
+    "dateRaw": "09.09.2026",
+    "dayOfWeek": "Mittwoch",
+    "calendarWeek": 37,
+    "workers": [
+      {
+        "name": "Mariusz Kaczmarek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Ahmed Rahim",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Dominik Saczek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Piotr Szpeflik",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 4,
+    "expectedTotalHours": 40,
+    "workPerformed": [
+      "Transport der Scheiben 3.OG",
+      "Dämmung WEST-OST",
+      "Montage der Bleche Ansicht NORD-WEST",
+      "Verbindungsarbeiten"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN TRR - 26KW37.pdf",
+    "pageNumber": 4,
+    "projectName": "Trier Feuerwache",
+    "projectNumber": "250140",
+    "client": "Stadt Trier",
+    "address": "Südallee / Kaiserstraße, 54290 Trier",
+    "reportNumber": "91",
+    "reportPage": "1/1",
+    "date": "2026-09-10",
+    "dateRaw": "10.09.2026",
+    "dayOfWeek": "Donnerstag",
+    "calendarWeek": 37,
+    "workers": [
+      {
+        "name": "Mariusz Kaczmarek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Ahmed Rahim",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Dominik Saczek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Piotr Szpeflik",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 4,
+    "expectedTotalHours": 40,
+    "workPerformed": [
+      "Montage von Styrodur, Montage von Blechen Ansicht Nord-West",
+      "Schneiden und Montage von Blechen 3.OG 024 022"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN TRR - 26KW37.pdf",
+    "pageNumber": 5,
+    "projectName": "Trier Feuerwache",
+    "projectNumber": "250140",
+    "client": "Stadt Trier",
+    "address": "Südallee / Kaiserstraße, 54290 Trier",
+    "reportNumber": "92",
+    "reportPage": "1/1",
+    "date": "2026-09-11",
+    "dateRaw": "11.09.2026",
+    "dayOfWeek": "Freitag",
+    "calendarWeek": 37,
+    "workers": [
+      {
+        "name": "Mariusz Kaczmarek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Ahmed Rahim",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Dominik Saczek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Piotr Szpeflik",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Jacek Janko",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Michal Aniol",
+        "company": "",
+        "startTime": "07:00",
+        "endTime": "16:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 8
+      }
+    ],
+    "expectedPersonalCount": 6,
+    "expectedTotalHours": 58,
+    "workPerformed": [
+      "Verglasung 3.OG",
+      "Montage der Anpressleisten",
+      "Kleben der Folie, Anschlussarbeiten"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN TRR - 26KW37.pdf",
+    "pageNumber": 6,
+    "projectName": "Trier Feuerwache",
+    "projectNumber": "250140",
+    "client": "Stadt Trier",
+    "address": "Südallee / Kaiserstraße, 54290 Trier",
+    "reportNumber": "93",
+    "reportPage": "1/1",
+    "date": "2026-09-12",
+    "dateRaw": "12.09.2026",
+    "dayOfWeek": "Samstag",
+    "calendarWeek": 37,
+    "workers": [
+      {
+        "name": "Mariusz Kaczmarek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "14:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 7
+      },
+      {
+        "name": "Ahmed Rahim",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "14:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 7
+      },
+      {
+        "name": "Dominik Saczek",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "14:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 7
+      },
+      {
+        "name": "Piotr Szpeflik",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "14:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 7
+      },
+      {
+        "name": "Jacek Janko",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "14:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 7
+      },
+      {
+        "name": "Michal Aniol",
+        "company": "",
+        "startTime": "07:00",
+        "endTime": "14:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 7
+      }
+    ],
+    "expectedPersonalCount": 6,
+    "expectedTotalHours": 42,
+    "workPerformed": [
+      "Transport und Montage von Aufzugsanlagen"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN Weißensee Campus - 26KW42.pdf",
+    "pageNumber": 1,
+    "projectName": "Weißensee Campus München",
+    "projectNumber": "240150",
+    "client": "Landeshauptstadt München",
+    "address": "Weißenseestraße 45 / Traunsteiner Straße 2-8, 81549 München, Obergießing-Fasangarten",
+    "reportNumber": "333",
+    "reportPage": "1/1",
+    "date": "2026-10-13",
+    "dateRaw": "13.10.2026",
+    "dayOfWeek": "Dienstag",
+    "calendarWeek": 42,
+    "workers": [
+      {
+        "name": "Stanislawczyk Slawomir",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Len Piotr",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Zajdel Janusz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Pawel Marcula",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Oskar Chmura",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Grzegorz Jeziewski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Jacek Siudakiewicz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Adam Kujawa",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 8,
+    "expectedTotalHours": 80,
+    "workPerformed": [
+      "- Montage der Fensteranschlussleisten EG",
+      "- Transport der Deckenschalung",
+      "- Dämmung 2.OG"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN Weißensee Campus - 26KW42.pdf",
+    "pageNumber": 2,
+    "projectName": "Weißensee Campus München",
+    "projectNumber": "240150",
+    "client": "Landeshauptstadt München",
+    "address": "Weißenseestraße 45 / Traunsteiner Straße 2-8, 81549 München, Obergießing-Fasangarten",
+    "reportNumber": "332",
+    "reportPage": "1/1",
+    "date": "2026-10-12",
+    "dateRaw": "12.10.2026",
+    "dayOfWeek": "Montag",
+    "calendarWeek": 42,
+    "workers": [
+      {
+        "name": "Stanislawczyk Slawomir",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Len Piotr",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Zajdel Janusz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Pawel Marcula",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Oskar Chmura",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Grzegorz Jeziewski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Jacek Siudakiewicz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Adam Kujawa",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 8,
+    "expectedTotalHours": 80,
+    "workPerformed": [
+      "- Montage der Fensteranschlussleisten EG",
+      "- Anbringen der Laibungen Ansicht Süd"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN Weißensee Campus - 26KW42.pdf",
+    "pageNumber": 3,
+    "projectName": "Weißensee Campus München",
+    "projectNumber": "240150",
+    "client": "Landeshauptstadt München",
+    "address": "Weißenseestraße 45 / Traunsteiner Straße 2-8, 81549 München, Obergießing-Fasangarten",
+    "reportNumber": "334",
+    "reportPage": "1/1",
+    "date": "2026-10-14",
+    "dateRaw": "14.10.2026",
+    "dayOfWeek": "Mittwoch",
+    "calendarWeek": 42,
+    "workers": [
+      {
+        "name": "Stanislawczyk Slawomir",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Len Piotr",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Zajdel Janusz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Pawel Marcula",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Oskar Chmura",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Grzegorz Jeziewski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Jacek Siudakiewicz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Adam Kujawa",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 8,
+    "expectedTotalHours": 80,
+    "workPerformed": [
+      "- Montage der Fensteranschlussleisten EG",
+      "- Anbringen der Geländer"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN Weißensee Campus - 26KW42.pdf",
+    "pageNumber": 4,
+    "projectName": "Weißensee Campus München",
+    "projectNumber": "240150",
+    "client": "Landeshauptstadt München",
+    "address": "Weißenseestraße 45 / Traunsteiner Straße 2-8, 81549 München, Obergießing-Fasangarten",
+    "reportNumber": "335",
+    "reportPage": "1/1",
+    "date": "2026-10-15",
+    "dateRaw": "15.10.2026",
+    "dayOfWeek": "Donnerstag",
+    "calendarWeek": 42,
+    "workers": [
+      {
+        "name": "Stanislawczyk Slawomir",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Len Piotr",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Zajdel Janusz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Pawel Marcula",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Oskar Chmura",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Grzegorz Jeziewski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Jacek Siudakiewicz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Adam Kujawa",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 8,
+    "expectedTotalHours": 80,
+    "workPerformed": [],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN Weißensee Campus - 26KW42.pdf",
+    "pageNumber": 5,
+    "projectName": "Weißensee Campus München",
+    "projectNumber": "240150",
+    "client": "Landeshauptstadt München",
+    "address": "Weißenseestraße 45 / Traunsteiner Straße 2-8, 81549 München, Obergießing-Fasangarten",
+    "reportNumber": "336",
+    "reportPage": "1/1",
+    "date": "2026-10-16",
+    "dateRaw": "16.10.2026",
+    "dayOfWeek": "Freitag",
+    "calendarWeek": 42,
+    "workers": [
+      {
+        "name": "Stanislawczyk Slawomir",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Len Piotr",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Zajdel Janusz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Pawel Marcula",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Oskar Chmura",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Grzegorz Jeziewski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Jacek Siudakiewicz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      },
+      {
+        "name": "Adam Kujawa",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "18:00",
+        "breakHours": 1,
+        "breakMinutes": 60,
+        "hours": 10
+      }
+    ],
+    "expectedPersonalCount": 8,
+    "expectedTotalHours": 80,
+    "workPerformed": [
+      "- Montage der Rahmen der Höfe",
+      "- Anbringen von hölzernen Blindkappen"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  {
+    "sourceFile": "Bautagesbericht SN Weißensee Campus - 26KW42.pdf",
+    "pageNumber": 6,
+    "projectName": "Weißensee Campus München",
+    "projectNumber": "240150",
+    "client": "Landeshauptstadt München",
+    "address": "Weißenseestraße 45 / Traunsteiner Straße 2-8, 81549 München, Obergießing-Fasangarten",
+    "reportNumber": "337",
+    "reportPage": "1/1",
+    "date": "2026-10-17",
+    "dateRaw": "17.10.2026",
+    "dayOfWeek": "Samstag",
+    "calendarWeek": 42,
+    "workers": [
+      {
+        "name": "Stanislawczyk Slawomir",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Len Piotr",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Zajdel Janusz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Pawel Marcula",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Oskar Chmura",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Grzegorz Jeziewski",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Jacek Siudakiewicz",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      },
+      {
+        "name": "Adam Kujawa",
+        "company": "Seufert-Niklaus GmbH",
+        "startTime": "07:00",
+        "endTime": "13:00",
+        "breakHours": 0,
+        "breakMinutes": 0,
+        "hours": 6
+      }
+    ],
+    "expectedPersonalCount": 8,
+    "expectedTotalHours": 48,
+    "workPerformed": [
+      "- Transport und Montage der Fensterbänke"
+    ],
+    "specialOccurrences": "Keine besonderen Vorkommnisse",
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  }
+]
