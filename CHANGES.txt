@@ -1,0 +1,42 @@
+# SN-Notes Project - Change Log
+## Version: beta 0.0.2
+
+### Project Status
+This is an unfinished project for managing construction site daily reports (Bautagesbericht PDFs).
+The web application will serve for data entry, editing, and retrieving data from the Neon PostgreSQL database.
+
+### Core Features (Planned)
+- Web interface (http://localhost:3000) for report management
+- PDF parsing from Bautagesbericht format
+- Database operations with Neon PostgreSQL
+- User authentication and role management (future)
+- Voice input support (Web Speech API, requires HTTPS)
+
+### Recent Changes (beta 0.0.2)
+- Initial Git repository setup
+- Project structure organization
+- SQL schema defined (3 core tables: sites, employees, reports)
+- Node.js server with PDF parsing capability
+- Front-end interface with dashboard, report viewer, employee management
+- PDF sample data included (9 sample files)
+
+### Next Steps (beta 0.0.3 planned)
+- [ ] Add .gitignore for node_modules, .env, output/
+- [ ] Configure GitHub remote repository
+- [ ] Move database connection strings to .env (not committed)
+- [ ] Test PDF parsing with sample data
+- [ ] Implement CRUD operations for reports
+- [ ] Add employee management UI
+- [ ] Implement search/filter functionality
+- [ ] Add report generation/printing functionality
+
+### Database
+- Neon PostgreSQL connection string stored in local .env file
+- Do NOT commit .env to GitHub!
+- Current schema: sites, employees, reports tables
+- 9 sample builds, 52 employees, 53 reports currently loaded
+
+### Deployment Notes
+- Application runs on http://localhost:3000
+- For mobile voice input, deploy with HTTPS (Render, Railway, etc.)
+- Voice input requires secure context (HTTPS)
