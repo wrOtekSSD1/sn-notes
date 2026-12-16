@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.example
+
+# Logs
+*.log
+
+# Runtime artifacts
+output/
+
+# Prototypes
+prototyp/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# PDF samples (keep .gitkeep if needed)
+pdf/*.pdf
+
+# Build/Cache artifacts
+*.tgz
+*.tar.gz
